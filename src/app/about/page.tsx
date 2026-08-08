@@ -35,7 +35,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-4 font-cinzel">Our Story</h2>
           <div className="max-w-3xl mx-auto space-y-4 text-gray-700">
-            <p>Founded on the principle that cleaning should be reliable, professional, and honest. We serve West London households and businesses with respect and attention to detail.</p>
+            <p>Founded in 2024 on the principle that cleaning should be reliable, professional, and honest. We serve West London households and businesses with respect and attention to detail.</p>
             <p>Every team member is background-checked and trained to our standards. This isn't a franchise operation—it's founder-led, locally accountable service from people who genuinely care about delivering quality work.</p>
             <p>Your home and business are important. We treat them like they're ours.</p>
           </div>
@@ -54,6 +54,24 @@ export default function AboutPage() {
               <div key={value.title} className="bg-white p-6 rounded shadow">
                 <h3 className="font-bold text-[#001F3F] mb-2 text-lg">{value.title}</h3>
                 <p className="text-gray-700">{value.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-4">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold text-[#001F3F] mb-12 text-center font-cinzel">By The Numbers</h2>
+          <div className="grid md:grid-cols-3 gap-6 text-center">
+            {[
+              { badge: "500+", label: "Deposits Recovered" },
+              { badge: "1000+", label: "Properties Cleaned" },
+              { badge: "100%", label: "Satisfaction Guarantee" },
+            ].map((item, idx) => (
+              <div key={idx} className="bg-white p-6 rounded shadow">
+                <div className="text-4xl font-bold text-brand-gold mb-4">{item.badge}</div>
+                <p className="font-medium text-gray-700">{item.label}</p>
               </div>
             ))}
           </div>
