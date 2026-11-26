@@ -54,7 +54,7 @@ export default function LoginPage() {
                 onChange={(e) => setEmail(e.target.value)}
                 required
                 className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-navy"
-                placeholder="admin@neatedge.co.uk"
+                placeholder="admin@neatedgecleaning.com"
               />
             </div>
 

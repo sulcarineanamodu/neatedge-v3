@@ -79,8 +79,8 @@ export function CustomerEnquiryReceivedEmail({ name, enquiryType, leadId }: Cust
         <p>
           If you need to reach us sooner, feel free to call us on{' '}
           <strong>
-            <a href="tel:07886091926" style={{ color: '#1a7a4a', textDecoration: 'none' }}>
-              07886 091926
+            <a href="tel:07414451722" style={{ color: '#1a7a4a', textDecoration: 'none' }}>
+              07414 451722
             </a>
           </strong>
           .
@@ -111,8 +111,8 @@ export function CustomerEnquiryReceivedEmail({ name, enquiryType, leadId }: Cust
             info@neatedgecleaning.com
           </a>
           {' • '}
-          <a href="tel:07886091926" style={{ color: '#6b7280' }}>
-            07886 091926
+          <a href="tel:07414451722" style={{ color: '#6b7280' }}>
+            07414 451722
           </a>
         </p>
       </div>

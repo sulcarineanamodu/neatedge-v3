@@ -132,10 +132,10 @@ export const Footer: React.FC = () => {
               <p>
                 Phone:{' '}
                 <a
-                  href="tel:07886091926"
+                  href="tel:07414451722"
                   className="text-brand-gold hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white rounded px-1"
                 >
-                  07886 091926
+                  07414 451722
                 </a>
               </p>
               <p>London, UK</p>

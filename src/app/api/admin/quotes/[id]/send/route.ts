@@ -118,7 +118,7 @@ export async function POST(
 
       <div class="footer">
         <p><strong>Neatedge Cleaning Ltd</strong></p>
-        <p>neatedgecleaning.co.uk | info@neatedgecleaning.com | 07886 091926</p>
+        <p>neatedgecleaning.com | info@neatedgecleaning.com | 07414 451722</p>
       </div>
     </div>
   </body>

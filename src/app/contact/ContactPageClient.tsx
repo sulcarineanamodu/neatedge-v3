@@ -29,7 +29,7 @@ export default function ContactPageClient() {
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Have a question? Ready to book? We'd love to hear from you.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="#contact-form" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Send a Message</a>
-              <a href="tel:07886091926" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07886 091926</a>
+              <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
@@ -40,7 +40,7 @@ export default function ContactPageClient() {
           <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Contact Options</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Call Us", phone: "07886 091926", hours: ["Mon–Fri: 8am–6pm", "Sat: 10am–4pm", "Sun: Closed"] },
+              { title: "Call Us", phone: "07414 451722", hours: ["Mon–Fri: 8am–6pm", "Sat: 10am–4pm", "Sun: Closed"] },
               { title: "Email Us", email: "info@neatedgecleaning.com", note: "Within 24 hours" },
               { title: "Message Us", note: "WhatsApp for quick inquiries" },
             ].map((method, idx) => (
@@ -165,7 +165,7 @@ export default function ContactPageClient() {
           <h2 className="text-4xl font-bold mb-4 font-cinzel">Ready to Get Started?</h2>
           <p className="text-lg mb-8 text-grey-light">Get in touch today. We'll discuss your cleaning needs and provide a free quote within 24 hours.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:07886091926" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Call 07886 091926</a>
+            <a href="tel:07414451722" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Call 07414 451722</a>
             <a href="mailto:info@neatedgecleaning.com" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Email Us</a>
           </div>
         </div>

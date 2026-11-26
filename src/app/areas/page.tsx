@@ -25,7 +25,7 @@ export default function AreasPage() {
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Based locally, familiar with your community. Reliable service you can count on.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Get a Cleaning Estimate</a>
-              <a href="tel:07886091926" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07886 091926</a>
+              <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
@@ -91,7 +91,7 @@ export default function AreasPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { q: 'Do you serve my postcode?', a: 'If you\'re in Uxbridge, West Drayton, Hayes, Hillingdon, or surrounding areas, we almost certainly do. Contact us with your postcode to confirm.' },
-              { q: 'Can you serve areas outside your primary coverage?', a: 'We may be able to. Give us a call on 07886 091926 and we can discuss whether we can help.' },
+              { q: 'Can you serve areas outside your primary coverage?', a: 'We may be able to. Give us a call on 07414 451722 and we can discuss whether we can help.' },
               { q: 'Why does location matter for cleaning services?', a: 'Being local means faster response times, lower travel costs, and genuine accountability. We\'re invested in our community.' },
               { q: 'How quickly can you schedule in my area?', a: 'Primary areas like Uxbridge often have same-day or next-day availability. Other areas typically within 2-3 days. Call for current availability.' },
             ].map((item, idx) => (
@@ -110,7 +110,7 @@ export default function AreasPage() {
           <p className="text-lg mb-8 text-grey-light">Get in touch. We'll confirm coverage and discuss how we can help with your cleaning needs.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Contact Us</a>
-            <a href="tel:07886091926" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07886 091926</a>
+            <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>
       </section>

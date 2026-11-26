@@ -25,7 +25,7 @@ export default function CarpetCleaningPage() {
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Whether it's a single room or whole home, we restore your carpets to their best.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Book Your Carpet Clean</a>
-              <a href="tel:07886091926" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07886 091926</a>
+              <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
@@ -131,7 +131,7 @@ export default function CarpetCleaningPage() {
           <p className="text-lg mb-8 text-grey-light">Professional cleaning from people who genuinely care about your satisfaction.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Book Your Carpet Clean</a>
-            <a href="tel:07886091926" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07886 091926</a>
+            <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>
       </section>

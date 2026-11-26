@@ -77,7 +77,7 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
     canonical: 'https://neatedgecleaning.com/services/office-cleaning',
   },
   '/contact': {
-    title: 'Contact Neatedge Cleaning | Get a Quote | 07886 091926',
+    title: 'Contact Neatedge Cleaning | Get a Quote | 07414 451722',
     description: 'Get in touch for a free cleaning estimate. Phone, email, form, or WhatsApp. We respond within 24 hours.',
     canonical: 'https://neatedgecleaning.com/contact',
   },
@@ -192,7 +192,7 @@ export function generateOrganizationSchema() {
       '@type': 'ContactPoint',
       contactType: 'Customer Service',
       email: 'info@neatedgecleaning.com',
-      telephone: '+447886091926',
+      telephone: '+447414451722',
     },
     address: {
       '@type': 'PostalAddress',
@@ -218,7 +218,7 @@ export function generateLocalBusinessSchema() {
       addressLocality: 'West London',
       areaServed: ['Uxbridge', 'West Drayton', 'Hayes', 'Hillingdon'],
     },
-    telephone: '+447886091926',
+    telephone: '+447414451722',
     email: 'info@neatedgecleaning.com',
     url: 'https://neatedgecleaning.com/',
     priceRange: '$$',

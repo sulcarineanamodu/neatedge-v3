@@ -221,7 +221,7 @@ export default function ServicesPage() {
           <p className="text-lg text-gray-100 mb-8">Get a free quote or book a site survey. No obligation, no hidden costs.</p>
           <div className="flex gap-4 justify-center">
             <a href="/contact?enquiry=estimate" className="inline-block bg-[#D4A574] text-[#001F3F] font-semibold px-8 py-3 rounded hover:bg-yellow-600">Get a Free Quote</a>
-            <a href="tel:07886091926" className="inline-block border-2 border-[#D4A574] text-[#D4A574] font-semibold px-8 py-3 rounded hover:bg-[#D4A574] hover:text-[#001F3F]">Call 07886 091926</a>
+            <a href="tel:07414451722" className="inline-block border-2 border-[#D4A574] text-[#D4A574] font-semibold px-8 py-3 rounded hover:bg-[#D4A574] hover:text-[#001F3F]">Call 07414 451722</a>
           </div>
         </div>
       </section>

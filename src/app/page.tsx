@@ -664,9 +664,9 @@ export default function Home() {
                 Get a Cleaning Estimate
               </Button>
             </a>
-            <a href="tel:07886091926" className="inline-block">
+            <a href="tel:07414451722" className="inline-block">
               <Button variant="ghost" size="lg">
-                Call 07886 091926
+                Call 07414 451722
               </Button>
             </a>
           </motion.div>
@@ -727,10 +727,10 @@ export default function Home() {
                 <div>
                   <p className="text-grey-light text-xs uppercase tracking-wide mb-xs">Phone</p>
                   <a
-                    href="tel:07886091926"
+                    href="tel:07414451722"
                     className="text-white hover:text-brand-gold transition-colors duration-200 font-medium"
                   >
-                    07886 091926
+                    07414 451722
                   </a>
                 </div>
                 <div>

@@ -93,10 +93,10 @@ export const Header: React.FC<{ logoSrc?: string }> = ({ logoSrc }) => {
         {/* CTA and Phone */}
         <div className="hidden lg:flex items-center gap-md flex-shrink-0 whitespace-nowrap">
           <a
-            href="tel:07886091926"
+            href="tel:07414451722"
             className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
           >
-            07886 091926
+            07414 451722
           </a>
           <a
             href="/contact?enquiry=estimate"
@@ -196,10 +196,10 @@ export const Header: React.FC<{ logoSrc?: string }> = ({ logoSrc }) => {
               Contact
             </a>
             <a
-              href="tel:07886091926"
+              href="tel:07414451722"
               className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
             >
-              07886 091926
+              07414 451722
             </a>
             <a
               href="/contact?enquiry=estimate"
