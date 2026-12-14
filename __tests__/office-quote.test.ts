@@ -293,7 +293,9 @@ describe('Internal notification email', () => {
       'Evening, after the office closes',
       'key-holder access after 6pm',
     ]) {
-      expect(html).toContain(text.replace(/,/g, ','));
+      expect(html).toContain(text);
     }
+    expect(html).toContain('Not given');
+    expect(html).not.toContain('href="tel:"');
   });
 });

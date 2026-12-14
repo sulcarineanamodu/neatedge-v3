@@ -190,9 +190,13 @@ export function InternalNewLeadEmail({
             <tr style={{ borderBottom: '1px solid #e5e7eb' }}>
               <td style={{ padding: '12px', fontWeight: 'bold', color: '#1f2937' }}>Phone:</td>
               <td style={{ padding: '12px', color: '#6b7280' }}>
-                <a href={`tel:${telephone}`} style={{ color: '#1a7a4a', textDecoration: 'none' }}>
-                  {telephone}
-                </a>
+                {telephone ? (
+                  <a href={`tel:${telephone}`} style={{ color: '#1a7a4a', textDecoration: 'none' }}>
+                    {telephone}
+                  </a>
+                ) : (
+                  'Not given'
+                )}
               </td>
             </tr>
             <tr style={{ borderBottom: '1px solid #e5e7eb' }}>

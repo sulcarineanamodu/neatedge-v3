@@ -171,7 +171,6 @@ export function officeQuoteDetails(q: OfficeQuote): { label: string; value: stri
     { label: 'Approximate office size', value: optionLabel(OFFICE_SIZE_OPTIONS, q.officeSize) || 'Not given' },
     { label: 'Preferred cleaning window', value: optionLabel(OFFICE_WINDOW_OPTIONS, q.cleaningWindow) || 'Not given' },
     { label: 'Site survey requested', value: q.siteSurveyRequested ? 'Yes' : 'No' },
-    { label: 'Phone', value: q.telephone || 'Not given' },
   ];
 }
 
@@ -180,6 +179,7 @@ export function officeQuoteMessage(q: OfficeQuote): string {
   const lines = [
     '[RECURRING OFFICE CLEANING QUOTE]',
     ...officeQuoteDetails(q).map((d) => `${d.label}: ${d.value}`),
+    `Phone: ${q.telephone || 'Not given'}`,
   ];
   if (q.message) {
     lines.push('', 'Anything else we should know:', q.message);
