@@ -7,6 +7,12 @@ import {
   officeQuoteDetails,
   officeEnquiryLabel,
 } from '@/lib/office-quote';
+import {
+  validateContactEnquiry,
+  contactEnquiryToLead,
+  contactEnquiryDetails,
+  contactEnquiryLabel,
+} from '@/lib/contact-enquiry';
 import { createLead, checkDuplicateSubmission } from '@/lib/db/leads';
 import {
   sendCustomerAcknowledgementEmail,
@@ -90,6 +96,22 @@ export async function POST(request: NextRequest) {
       data = officeQuoteToLead(office.data);
       notificationLabel = officeEnquiryLabel(office.data);
       notificationDetails = officeQuoteDetails(office.data);
+    } else if (
+      typeof rawData === 'object' &&
+      rawData !== null &&
+      (rawData as Record<string, unknown>).formType === 'contact'
+    ) {
+      // General contact form (all other enquiry types)
+      const contact = validateContactEnquiry(rawData);
+      if (!contact.success) {
+        return NextResponse.json(
+          { error: 'Please check the highlighted fields.', errors: contact.errors },
+          { status: 400 }
+        );
+      }
+      data = contactEnquiryToLead(contact.data);
+      notificationLabel = contactEnquiryLabel(contact.data);
+      notificationDetails = contactEnquiryDetails(contact.data);
     } else {
       const validation = enquirySubmissionSchema.safeParse(rawData);
 

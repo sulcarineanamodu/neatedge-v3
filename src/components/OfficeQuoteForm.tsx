@@ -11,7 +11,7 @@ import {
   type FieldError,
   type OfficeEnquiryType,
 } from '@/lib/office-quote';
-import { trackEvent } from '@/lib/analytics';
+import { trackLeadSubmitted } from '@/lib/lead-analytics';
 
 type Values = {
   name: string;
@@ -126,12 +126,10 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
       if (response.ok && body.success) {
         setStatus('success');
         // Completion event only after the enquiry is accepted. No personal data in the payload.
-        trackEvent({
-          name: 'office_quote_submitted',
-          category: 'lead',
-          label: values.siteSurveyRequested ? 'office-cleaning-quote-survey' : 'office-cleaning-quote',
-          timestamp: new Date(),
-        });
+        trackLeadSubmitted(
+          'office_quote_submitted',
+          values.siteSurveyRequested ? 'office-cleaning-quote-survey' : 'office-cleaning-quote',
+        );
         requestAnimationFrame(() => successRef.current?.focus());
         return;
       }
@@ -466,7 +464,11 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
             className="mt-1 h-5 w-5 rounded border-gray-400"
           />
           <label htmlFor="office-privacyConsent" className="text-sm text-gray-800">
-            I agree that Neatedge Cleaning can use these details to respond to my enquiry.{' '}
+            I agree that Neatedge Cleaning can use these details to respond to my enquiry, as described in the{' '}
+            <a href="/privacy" className="underline">
+              privacy policy
+            </a>
+            .{' '}
             <span aria-hidden="true">*</span>
           </label>
         </div>

@@ -51,6 +51,10 @@ export default function RootLayout({
         <Header />
         <main className="flex-grow">{children}</main>
         <ChatbotPanel />
+        {process.env.VERCEL_ENV === 'production' && (
+          // Vercel Web Analytics: cookieless page views and lead events
+          <script defer src="/_vercel/insights/script.js" />
+        )}
       </body>
     </html>
   );
