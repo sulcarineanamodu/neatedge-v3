@@ -31,6 +31,11 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
     description: 'Founded on reliability, accountability, and respect. Learn about the Neatedge Cleaning team, our values, and why we\'re trusted by West London homes and businesses.',
     canonical: 'https://neatedgecleaning.com/about',
   },
+  '/privacy': {
+    title: 'Privacy Policy | Neatedge Cleaning',
+    description: 'How Neatedge Cleaning Ltd collects, uses and protects the personal information you give us through our website, enquiry forms and chat assistant.',
+    canonical: 'https://neatedgecleaning.com/privacy',
+  },
   '/areas': {
     title: 'Service Areas | Neatedge Cleaning West London & Surroundings',
     description: 'We serve Uxbridge, West Drayton, Hayes, Hillingdon and surrounding areas. Local service, fast response times, genuine accountability.',

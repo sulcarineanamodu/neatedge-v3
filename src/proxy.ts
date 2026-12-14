@@ -8,7 +8,6 @@ export function proxy(request: NextRequest) {
 
   // Admin auth check
   if (
-    request.nextUrl.pathname === '/admin/login' ||
     !request.nextUrl.pathname.startsWith('/admin')
   ) {
     return response;
@@ -17,7 +16,7 @@ export function proxy(request: NextRequest) {
   const sessionCookie = request.cookies.get('admin_session');
 
   if (!sessionCookie) {
-    return NextResponse.redirect(new URL('/admin/login', request.url));
+    return NextResponse.redirect(new URL('/login', request.url));
   }
 
   return response;

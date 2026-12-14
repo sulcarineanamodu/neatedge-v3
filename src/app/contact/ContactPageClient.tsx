@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import Footer from "@/components/Footer";
 import OfficeQuoteForm from "@/components/OfficeQuoteForm";
+import GeneralEnquiryForm from "@/components/GeneralEnquiryForm";
 import { isOfficeEnquiryType, OFFICE_SURVEY_ENQUIRY } from "@/lib/office-quote";
 
 export default function ContactPageClient() {
@@ -27,51 +28,7 @@ export default function ContactPageClient() {
             <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-8 font-cinzel">Send Us Your Details</h2>
             <p className="text-center text-gray-700 mb-8">Fill out the form below and we'll respond within 24 hours with a quote or to discuss your needs.</p>
 
-            <form action="/api/enquiry" method="POST" className="bg-white p-8 rounded shadow space-y-6">
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Enquiry Type</label>
-                <select defaultValue={enquiry} name="enquiry" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]">
-                  <option value="general">General Enquiry</option>
-                  <option value="estimate">Cleaning Estimate</option>
-                  <option value="residential-estimate">Residential Estimate</option>
-                  <option value="commercial-quote">Commercial Quote</option>
-                  <option value="commercial-survey">Commercial Site Survey</option>
-                  <option value="end-of-tenancy-quote">End-of-Tenancy Quote</option>
-                  <option value="deep-cleaning-quote">Deep Cleaning Quote</option>
-                  <option value="property-partnership">Property Professional Partnership</option>
-                </select>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <label className="block text-sm font-medium text-[#001F3F] mb-2">Your Name</label>
-                  <input type="text" name="name" placeholder="John Smith" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-[#001F3F] mb-2">Email Address</label>
-                  <input type="email" name="email" placeholder="you@example.com" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Phone Number</label>
-                <input type="tel" name="phone" placeholder="07123 456789" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
-              </div>
-
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Property Type & Location</label>
-                <input type="text" name="property" placeholder="e.g., 2-bed house in Uxbridge" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
-              </div>
-
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Tell Us About Your Cleaning Needs</label>
-                <textarea name="message" placeholder="What cleaning services are you looking for?" rows={4} className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]"></textarea>
-              </div>
-
-              <button type="submit" className="w-full bg-brand-gold text-brand-navy font-semibold py-3 rounded hover:bg-yellow-400 transition-colors">Send Enquiry</button>
-
-              <p className="text-xs text-gray-600 text-center">We'll respond within 24 hours. Typical response time is 2-4 hours.</p>
-            </form>
+            <GeneralEnquiryForm initialEnquiry={enquiry} />
             </>
           )}
         </div>
