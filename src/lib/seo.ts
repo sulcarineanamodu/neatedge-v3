@@ -72,8 +72,8 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
     canonical: 'https://neatedgecleaning.com/services/end-of-tenancy-cleaning',
   },
   '/services/office-cleaning': {
-    title: 'Office Cleaning Services | Flexible Scheduling | Neatedge Cleaning',
-    description: 'Professional office cleaning with minimal disruption. Daily, weekly or bi-weekly service. Fully insured, trained teams, responsive.',
+    title: 'Office Cleaning in Heathrow, Hayes, West Drayton & Uxbridge',
+    description: 'Request a recurring office cleaning quote in Heathrow, Hayes, West Drayton or Uxbridge. Tell Neatedge Cleaning your postcode, schedule and cleaning needs.',
     canonical: 'https://neatedgecleaning.com/services/office-cleaning',
   },
   '/contact': {

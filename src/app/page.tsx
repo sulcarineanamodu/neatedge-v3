@@ -294,7 +294,7 @@ export default function Home() {
               viewport={{ once: true, margin: '-100px' }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              <div className="group cursor-pointer">
+              <Link href="/services/office-cleaning" className="group block cursor-pointer">
                 <div className="relative h-40 sm:h-56 rounded-xl overflow-hidden shadow-md mb-md">
                   <Image
                     src="/images/neatedge-curated/commercial.webp"
@@ -310,7 +310,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </Link>
             </motion.div>
 
             {/* Bottom middle: Carpet Cleaning */}
@@ -695,7 +695,7 @@ export default function Home() {
                 <li><Link href="/commercial" className="text-grey-light hover:text-brand-gold transition-colors duration-200">Commercial Cleaning</Link></li>
                 <li><Link href="/" className="text-grey-light hover:text-brand-gold transition-colors duration-200">End of Tenancy</Link></li>
                 <li><Link href="/" className="text-grey-light hover:text-brand-gold transition-colors duration-200">Deep Cleaning</Link></li>
-                <li><Link href="/" className="text-grey-light hover:text-brand-gold transition-colors duration-200">Office Cleaning</Link></li>
+                <li><Link href="/services/office-cleaning" className="text-grey-light hover:text-brand-gold transition-colors duration-200">Office Cleaning</Link></li>
                 <li><Link href="/" className="text-grey-light hover:text-brand-gold transition-colors duration-200">Carpet Cleaning</Link></li>
               </ul>
             </div>
