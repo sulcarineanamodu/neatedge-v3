@@ -5,4 +5,4 @@ Disallow: /login/
 Disallow: /_next/
 Disallow: /.well-known/
 
-Sitemap: https://neatedgecleaning.com/sitemap.xml
+Sitemap: https://www.neatedgecleaning.com/sitemap.xml

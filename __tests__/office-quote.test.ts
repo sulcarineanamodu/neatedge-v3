@@ -248,7 +248,7 @@ describe('Office page and internal links', () => {
     const m = getPageMetadata('/services/office-cleaning');
     expect(m.title).toBe('Office Cleaning in Heathrow, Hayes, West Drayton & Uxbridge');
     expect(m.description).toContain('recurring office cleaning quote');
-    expect(m.canonical).toBe('https://neatedgecleaning.com/services/office-cleaning');
+    expect(m.canonical).toBe('https://www.neatedgecleaning.com/services/office-cleaning');
   });
 
   it('homepage, /areas and /commercial link to the office page', async () => {
@@ -258,7 +258,7 @@ describe('Office page and internal links', () => {
   });
 
   it('office page is in the sitemap', async () => {
-    expect(await read('public/sitemap.xml')).toContain('https://neatedgecleaning.com/services/office-cleaning');
+    expect(await read('public/sitemap.xml')).toContain('https://www.neatedgecleaning.com/services/office-cleaning');
   });
 });
 
@@ -297,5 +297,17 @@ describe('Internal notification email', () => {
     }
     expect(html).toContain('Not given');
     expect(html).not.toContain('href="tel:"');
+  });
+});
+
+describe('Canonical host', () => {
+  it('uses www (the host the apex redirects to) in metadata, sitemap and robots', async () => {
+    const files = ['src/lib/seo.ts', 'public/sitemap.xml', 'public/robots.txt', 'public/llms.txt'];
+    for (const f of files) {
+      const c = await fs.readFile(path.join(process.cwd(), f), 'utf-8');
+      expect(c, f).not.toMatch(/https:\/\/neatedgecleaning\.com/);
+    }
+    const { getPageMetadata } = await import('@/lib/seo');
+    expect(getPageMetadata('/').canonical).toBe('https://www.neatedgecleaning.com/');
   });
 });
