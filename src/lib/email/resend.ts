@@ -28,7 +28,8 @@ export async function sendCustomerAcknowledgementEmail(
   customerEmail: string,
   name: string,
   enquiryType: string,
-  leadId: string
+  leadId: string,
+  enquiryLabel?: string
 ): Promise<SendEmailResult> {
   try {
     const result = await resend.emails.send({
@@ -36,7 +37,7 @@ export async function sendCustomerAcknowledgementEmail(
       to: customerEmail,
       replyTo: REPLY_TO_EMAIL,
       subject: `We Received Your Enquiry • Neatedge Cleaning`,
-      react: CustomerEnquiryReceivedEmail({ name, enquiryType, leadId }),
+      react: CustomerEnquiryReceivedEmail({ name, enquiryType, leadId, enquiryLabel }),
     });
 
     if (result.error) {
@@ -73,15 +74,19 @@ export async function sendInternalLeadNotification(
   enquiryType: string,
   message: string | undefined,
   preferredContactMethod: string,
-  leadId: string
+  leadId: string,
+  enquiryLabel?: string,
+  details?: { label: string; value: string }[]
 ): Promise<SendEmailResult> {
   try {
     const result = await resend.emails.send({
       from: `Neatedge Cleaning <${SENDER_EMAIL}>`,
       to: INTERNAL_EMAIL,
       replyTo: email,
-      subject: `New Lead: ${name} • ${enquiryType}`,
+      subject: `New Lead: ${name} • ${enquiryLabel || enquiryType}`,
       react: InternalNewLeadEmail({
+        enquiryLabel,
+        details,
         name,
         email,
         telephone,

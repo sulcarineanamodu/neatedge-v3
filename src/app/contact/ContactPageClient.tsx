@@ -3,14 +3,84 @@
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import Footer from "@/components/Footer";
+import OfficeQuoteForm from "@/components/OfficeQuoteForm";
+import { isOfficeEnquiryType, OFFICE_SURVEY_ENQUIRY } from "@/lib/office-quote";
 
 export default function ContactPageClient() {
   const searchParams = useSearchParams();
   const enquiry = searchParams.get("enquiry") || "general";
+  const officeEnquiry = isOfficeEnquiryType(enquiry) ? enquiry : null;
+
+  const contactFormSection = (
+      <section className="py-16 px-4" id="contact-form">
+        <div className="max-w-2xl mx-auto">
+          {officeEnquiry ? (
+            <>
+              <h2 id="office-quote-heading" className="text-3xl sm:text-4xl font-bold text-center text-[#001F3F] mb-4 font-cinzel">
+                {officeEnquiry === OFFICE_SURVEY_ENQUIRY ? "Book an Office Site Survey" : "Get a Recurring Office Cleaning Quote"}
+              </h2>
+              <p className="text-center text-gray-700 mb-8">Tell us where your office is, how often you need cleaning and when we can access the premises.</p>
+              <OfficeQuoteForm enquiry={officeEnquiry} />
+            </>
+          ) : (
+            <>
+            <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-8 font-cinzel">Send Us Your Details</h2>
+            <p className="text-center text-gray-700 mb-8">Fill out the form below and we'll respond within 24 hours with a quote or to discuss your needs.</p>
+
+            <form action="/api/enquiry" method="POST" className="bg-white p-8 rounded shadow space-y-6">
+              <div>
+                <label className="block text-sm font-medium text-[#001F3F] mb-2">Enquiry Type</label>
+                <select defaultValue={enquiry} name="enquiry" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]">
+                  <option value="general">General Enquiry</option>
+                  <option value="estimate">Cleaning Estimate</option>
+                  <option value="residential-estimate">Residential Estimate</option>
+                  <option value="commercial-quote">Commercial Quote</option>
+                  <option value="commercial-survey">Commercial Site Survey</option>
+                  <option value="end-of-tenancy-quote">End-of-Tenancy Quote</option>
+                  <option value="deep-cleaning-quote">Deep Cleaning Quote</option>
+                  <option value="property-partnership">Property Professional Partnership</option>
+                </select>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <label className="block text-sm font-medium text-[#001F3F] mb-2">Your Name</label>
+                  <input type="text" name="name" placeholder="John Smith" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-[#001F3F] mb-2">Email Address</label>
+                  <input type="email" name="email" placeholder="you@example.com" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#001F3F] mb-2">Phone Number</label>
+                <input type="tel" name="phone" placeholder="07123 456789" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#001F3F] mb-2">Property Type & Location</label>
+                <input type="text" name="property" placeholder="e.g., 2-bed house in Uxbridge" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#001F3F] mb-2">Tell Us About Your Cleaning Needs</label>
+                <textarea name="message" placeholder="What cleaning services are you looking for?" rows={4} className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]"></textarea>
+              </div>
+
+              <button type="submit" className="w-full bg-brand-gold text-brand-navy font-semibold py-3 rounded hover:bg-yellow-400 transition-colors">Send Enquiry</button>
+
+              <p className="text-xs text-gray-600 text-center">We'll respond within 24 hours. Typical response time is 2-4 hours.</p>
+            </form>
+            </>
+          )}
+        </div>
+      </section>
+  );
 
   return (
     <main className="min-h-screen bg-white">
-      <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
+      <section className={`relative w-full ${officeEnquiry ? "py-20 sm:py-24" : "min-h-screen"} flex items-center justify-center overflow-hidden`}>
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/neatedge-curated/final-cta.webp"
@@ -25,15 +95,17 @@ export default function ContactPageClient() {
 
         <div className="relative z-10 w-full px-md sm:px-lg md:px-xl">
           <div className="max-w-4xl mx-auto text-white">
-            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Get in Touch With Neatedge</h1>
-            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Have a question? Ready to book? We'd love to hear from you.</p>
+            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>{officeEnquiry ? "Office Cleaning Quote" : "Get in Touch With Neatedge"}</h1>
+            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">{officeEnquiry ? "Share your office postcode, preferred frequency and cleaning window, and we'll confirm availability and discuss your quote." : "Have a question? Ready to book? We'd love to hear from you."}</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="#contact-form" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Send a Message</a>
+              <a href="#contact-form" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">{officeEnquiry ? "Start Your Quote" : "Send a Message"}</a>
               <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
       </section>
+
+      {officeEnquiry && contactFormSection}
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
@@ -69,58 +141,7 @@ export default function ContactPageClient() {
         </div>
       </section>
 
-      <section className="py-16 px-4" id="contact-form">
-        <div className="max-w-2xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-8 font-cinzel">Send Us Your Details</h2>
-          <p className="text-center text-gray-700 mb-8">Fill out the form below and we'll respond within 24 hours with a quote or to discuss your needs.</p>
-
-          <form action="/api/enquiry" method="POST" className="bg-white p-8 rounded shadow space-y-6">
-            <div>
-              <label className="block text-sm font-medium text-[#001F3F] mb-2">Enquiry Type</label>
-              <select defaultValue={enquiry} name="enquiry" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]">
-                <option value="general">General Enquiry</option>
-                <option value="estimate">Cleaning Estimate</option>
-                <option value="residential-estimate">Residential Estimate</option>
-                <option value="commercial-quote">Commercial Quote</option>
-                <option value="commercial-survey">Commercial Site Survey</option>
-                <option value="end-of-tenancy-quote">End-of-Tenancy Quote</option>
-                <option value="deep-cleaning-quote">Deep Cleaning Quote</option>
-                <option value="property-partnership">Property Professional Partnership</option>
-              </select>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Your Name</label>
-                <input type="text" name="name" placeholder="John Smith" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-[#001F3F] mb-2">Email Address</label>
-                <input type="email" name="email" placeholder="you@example.com" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" required />
-              </div>
-            </div>
-
-            <div>
-              <label className="block text-sm font-medium text-[#001F3F] mb-2">Phone Number</label>
-              <input type="tel" name="phone" placeholder="07123 456789" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
-            </div>
-
-            <div>
-              <label className="block text-sm font-medium text-[#001F3F] mb-2">Property Type & Location</label>
-              <input type="text" name="property" placeholder="e.g., 2-bed house in Uxbridge" className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]" />
-            </div>
-
-            <div>
-              <label className="block text-sm font-medium text-[#001F3F] mb-2">Tell Us About Your Cleaning Needs</label>
-              <textarea name="message" placeholder="What cleaning services are you looking for?" rows={4} className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-[#001F3F]"></textarea>
-            </div>
-
-            <button type="submit" className="w-full bg-brand-gold text-brand-navy font-semibold py-3 rounded hover:bg-yellow-400 transition-colors">Send Enquiry</button>
-
-            <p className="text-xs text-gray-600 text-center">We'll respond within 24 hours. Typical response time is 2-4 hours.</p>
-          </form>
-        </div>
-      </section>
+      {!officeEnquiry && contactFormSection}
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">

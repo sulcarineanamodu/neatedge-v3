@@ -1,5 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { enquirySubmissionSchema } from '@/lib/validation/enquiry';
+import { enquirySubmissionSchema, type EnquirySubmission } from '@/lib/validation/enquiry';
+import {
+  isOfficeEnquiryType,
+  validateOfficeQuote,
+  officeQuoteToLead,
+  officeQuoteDetails,
+  officeEnquiryLabel,
+} from '@/lib/office-quote';
 import { createLead, checkDuplicateSubmission } from '@/lib/db/leads';
 import {
   sendCustomerAcknowledgementEmail,
@@ -63,16 +70,38 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const validation = enquirySubmissionSchema.safeParse(rawData);
+    let data: EnquirySubmission;
+    let notificationLabel: string | undefined;
+    let notificationDetails: { label: string; value: string }[] | undefined;
+    const isOfficeEnquiry =
+      typeof rawData === 'object' &&
+      rawData !== null &&
+      isOfficeEnquiryType((rawData as Record<string, unknown>).enquiryType);
 
-    if (!validation.success) {
-      return NextResponse.json(
-        { error: 'Invalid enquiry data' },
-        { status: 400 }
-      );
+    if (isOfficeEnquiry) {
+      // Recurring office cleaning quote: office-specific server-side validation
+      const office = validateOfficeQuote(rawData);
+      if (!office.success) {
+        return NextResponse.json(
+          { error: 'Please check the highlighted fields.', errors: office.errors },
+          { status: 400 }
+        );
+      }
+      data = officeQuoteToLead(office.data);
+      notificationLabel = officeEnquiryLabel(office.data);
+      notificationDetails = officeQuoteDetails(office.data);
+    } else {
+      const validation = enquirySubmissionSchema.safeParse(rawData);
+
+      if (!validation.success) {
+        return NextResponse.json(
+          { error: 'Invalid enquiry data' },
+          { status: 400 }
+        );
+      }
+
+      data = validation.data;
     }
-
-    const data = validation.data;
 
     // Check for duplicate submissions
     const isDuplicate = await checkDuplicateSubmission(data.email);
@@ -97,7 +126,9 @@ export async function POST(request: NextRequest) {
     }
 
     // Log submission (sanitized)
-    console.log(`[LEAD_SUBMITTED] Type: ${data.enquiryType}, Method: ${data.preferredContactMethod}`);
+    console.log(
+      `[LEAD_SUBMITTED] Type: ${isOfficeEnquiry ? 'office-cleaning-quote' : data.enquiryType}, Method: ${data.preferredContactMethod}`
+    );
 
     // Send emails (fire-and-forget, non-blocking)
     // Database save is primary transaction — emails are best-effort
@@ -107,7 +138,8 @@ export async function POST(request: NextRequest) {
         data.email,
         data.name,
         data.enquiryType,
-        result.leadId
+        result.leadId,
+        notificationLabel
       );
 
       if (customerEmailResult.success) {
@@ -136,7 +168,9 @@ export async function POST(request: NextRequest) {
         data.enquiryType,
         data.message,
         data.preferredContactMethod,
-        result.leadId
+        result.leadId,
+        notificationLabel,
+        notificationDetails
       );
 
       if (internalEmailResult.success) {

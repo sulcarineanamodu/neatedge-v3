@@ -34,7 +34,8 @@ export default function AreasPage() {
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-4 font-cinzel">Primary Coverage Areas</h2>
-          <p className="text-center text-gray-700 mb-12">We're based in West London and serve the following areas as our primary coverage zone. If you're outside these areas, reach out — we may still be able to help.</p>
+          <p className="text-center text-gray-700 mb-4">We're based in West London and serve the following areas as our primary coverage zone. If you're outside these areas, reach out — we may still be able to help.</p>
+          <p className="text-center text-gray-700 mb-12">Need regular cleaning for your workplace? See <a href="/services/office-cleaning" className="text-[#001F3F] font-semibold underline">recurring office cleaning in Heathrow, Hayes, West Drayton and Uxbridge</a>.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { name: 'Uxbridge', desc: 'Our home base. Full range of services, same-day availability often possible.' },

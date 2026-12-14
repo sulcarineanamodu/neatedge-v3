@@ -2,6 +2,7 @@ interface CustomerEmailProps {
   name: string;
   enquiryType: string;
   leadId: string;
+  enquiryLabel?: string;
 }
 
 interface InternalEmailProps {
@@ -13,13 +14,17 @@ interface InternalEmailProps {
   message?: string;
   preferredContactMethod: string;
   leadId: string;
+  /** Overrides the enquiry type shown, e.g. "Recurring office cleaning quote" */
+  enquiryLabel?: string;
+  /** Extra enquiry-specific details shown as table rows */
+  details?: { label: string; value: string }[];
 }
 
 /**
  * Customer Enquiry Acknowledgement Email
  * Sent to customer immediately after form submission
  */
-export function CustomerEnquiryReceivedEmail({ name, enquiryType, leadId }: CustomerEmailProps) {
+export function CustomerEnquiryReceivedEmail({ name, enquiryType, leadId, enquiryLabel }: CustomerEmailProps) {
   return (
     <div style={{ fontFamily: 'Arial, sans-serif', maxWidth: '600px', margin: '0 auto' }}>
       {/* Header */}
@@ -43,7 +48,7 @@ export function CustomerEnquiryReceivedEmail({ name, enquiryType, leadId }: Cust
 
         <p>
           Thank you for your enquiry to Neatedge Cleaning. We've received your request for{' '}
-          <strong>{formatEnquiryType(enquiryType)}</strong> and we're excited to help.
+          <strong>{enquiryLabel || formatEnquiryType(enquiryType)}</strong> and we're excited to help.
         </p>
 
         <p>
@@ -133,6 +138,8 @@ export function InternalNewLeadEmail({
   message,
   preferredContactMethod,
   leadId,
+  enquiryLabel,
+  details,
 }: InternalEmailProps) {
   return (
     <div style={{ fontFamily: 'Arial, sans-serif', maxWidth: '600px', margin: '0 auto' }}>
@@ -183,9 +190,13 @@ export function InternalNewLeadEmail({
             <tr style={{ borderBottom: '1px solid #e5e7eb' }}>
               <td style={{ padding: '12px', fontWeight: 'bold', color: '#1f2937' }}>Phone:</td>
               <td style={{ padding: '12px', color: '#6b7280' }}>
-                <a href={`tel:${telephone}`} style={{ color: '#1a7a4a', textDecoration: 'none' }}>
-                  {telephone}
-                </a>
+                {telephone ? (
+                  <a href={`tel:${telephone}`} style={{ color: '#1a7a4a', textDecoration: 'none' }}>
+                    {telephone}
+                  </a>
+                ) : (
+                  'Not given'
+                )}
               </td>
             </tr>
             <tr style={{ borderBottom: '1px solid #e5e7eb' }}>
@@ -197,9 +208,15 @@ export function InternalNewLeadEmail({
                 Enquiry Type:
               </td>
               <td style={{ padding: '12px', color: '#6b7280' }}>
-                <strong>{formatEnquiryType(enquiryType)}</strong>
+                <strong>{enquiryLabel || formatEnquiryType(enquiryType)}</strong>
               </td>
             </tr>
+            {details?.map((d) => (
+              <tr key={d.label} style={{ borderBottom: '1px solid #e5e7eb' }}>
+                <td style={{ padding: '12px', fontWeight: 'bold', color: '#1f2937' }}>{d.label}:</td>
+                <td style={{ padding: '12px', color: '#6b7280' }}>{d.value}</td>
+              </tr>
+            ))}
             <tr style={{ borderBottom: '1px solid #e5e7eb' }}>
               <td style={{ padding: '12px', fontWeight: 'bold', color: '#1f2937' }}>
                 Preferred Contact:
@@ -280,6 +297,7 @@ function formatEnquiryType(type: string): string {
     'residential-estimate': 'Residential Estimate',
     'commercial-survey': 'Commercial Survey',
     'property-partnership': 'Property Professional Partnership',
+    'office-cleaning-quote': 'Recurring Office Cleaning Quote',
   };
   return map[type] || type;
 }

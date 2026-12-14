@@ -51,7 +51,7 @@ export default function CommercialPage() {
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-4 font-cinzel">Recurring Cleaning — The Foundation of a Professional Workspace</h2>
-          <p className="text-lg text-gray-700 mb-12">Recurring cleaning is more effective than one-off deep cleans. We maintain your space consistently, adapt to your needs, and become a trusted extension of your team.</p>
+          <p className="text-lg text-gray-700 mb-12">Recurring cleaning is more effective than one-off deep cleans. We maintain your space consistently, adapt to your needs, and become a trusted extension of your team. Looking for regular cleaning for a single office? See our <a href="/services/office-cleaning" className="text-[#001F3F] font-semibold underline">office cleaning</a> page.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: "Weekly", desc: "Regular maintenance for high-traffic areas. Ideal for active offices and retail." },
