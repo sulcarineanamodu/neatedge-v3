@@ -11,11 +11,11 @@ import { getRobotsObject } from '@/lib/environment';
  * Default metadata for the site
  */
 export const DEFAULT_METADATA: PageMetadata = {
-  title: 'Professional Cleaning Across West London | Neatedge Cleaning',
+  title: 'Cleaning Services in Uxbridge, Hayes & West Drayton | Neatedge',
   description:
-    'Professional residential, commercial and property cleaning across Uxbridge, West Drayton, Hayes, Hillingdon and the Heathrow corridor. Founder-led service with £5M insurance.',
-  canonical: 'https://neatedgecleaning.com/',
-  ogImage: 'https://neatedgecleaning.com/og-image.jpg',
+    'Regular office and commercial cleaning, plus home and end-of-tenancy cleans, across Uxbridge, Hayes, West Drayton and around Heathrow. Request a quote online.',
+  canonical: 'https://www.neatedgecleaning.com/',
+  ogImage: 'https://www.neatedgecleaning.com/og-image.jpg',
   ogType: 'website',
   robots: 'index, follow',
 };
@@ -29,62 +29,62 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
   '/about': {
     title: 'About Neatedge Cleaning | Professional Cleaning in West London',
     description: 'Founded on reliability, accountability, and respect. Learn about the Neatedge Cleaning team, our values, and why we\'re trusted by West London homes and businesses.',
-    canonical: 'https://neatedgecleaning.com/about',
+    canonical: 'https://www.neatedgecleaning.com/about',
   },
   '/privacy': {
     title: 'Privacy Policy | Neatedge Cleaning',
     description: 'How Neatedge Cleaning Ltd collects, uses and protects the personal information you give us through our website, enquiry forms and chat assistant.',
-    canonical: 'https://neatedgecleaning.com/privacy',
+    canonical: 'https://www.neatedgecleaning.com/privacy',
   },
   '/areas': {
     title: 'Service Areas | Neatedge Cleaning West London & Surroundings',
     description: 'We serve Uxbridge, West Drayton, Hayes, Hillingdon and surrounding areas. Local service, fast response times, genuine accountability.',
-    canonical: 'https://neatedgecleaning.com/areas',
+    canonical: 'https://www.neatedgecleaning.com/areas',
   },
   '/commercial': {
     title: 'Commercial Office Cleaning | Flexible Scheduling | Neatedge',
     description: 'Professional office cleaning with 24/7 flexible scheduling. Keep your workspace professional, productive, and hygienic. £5M insured.',
-    canonical: 'https://neatedgecleaning.com/commercial',
+    canonical: 'https://www.neatedgecleaning.com/commercial',
   },
   '/residential': {
     title: 'Residential Home Cleaning | Weekly, Deep Clean & Refresh | Neatedge',
     description: 'Professional home cleaning for West London. Regular maintenance, deep cleans, and refresh cleans. DBS checked, fully insured, trusted locally.',
-    canonical: 'https://neatedgecleaning.com/residential',
+    canonical: 'https://www.neatedgecleaning.com/residential',
   },
   '/property-professionals': {
     title: 'Property Cleaning for Agents & Landlords | Neatedge Professional Service',
     description: 'Tailored cleaning solutions for estate agents, letting agents, landlords, and Airbnb hosts. Documented cleaning, flexible contracts, consistent quality.',
-    canonical: 'https://neatedgecleaning.com/property-professionals',
+    canonical: 'https://www.neatedgecleaning.com/property-professionals',
   },
   '/services': {
     title: 'Professional Cleaning Services | Residential, Commercial & Specialist | Neatedge',
     description: 'Explore our full range: residential, commercial, end-of-tenancy, deep cleaning, carpet care, and specialist services across West London.',
-    canonical: 'https://neatedgecleaning.com/services',
+    canonical: 'https://www.neatedgecleaning.com/services',
   },
   '/services/carpet-cleaning': {
     title: 'Professional Carpet Cleaning | Steam Extraction | Neatedge Cleaning',
     description: 'Professional carpet cleaning with hot water extraction. Removes dirt, stains, allergens and odours. Safe for kids and pets. 2-4 hour dry time.',
-    canonical: 'https://neatedgecleaning.com/services/carpet-cleaning',
+    canonical: 'https://www.neatedgecleaning.com/services/carpet-cleaning',
   },
   '/services/deep-cleaning': {
     title: 'Deep Cleaning Service | Thorough Home & Office Cleaning | Neatedge',
     description: 'Detailed, thorough cleaning of every corner. Move-in, move-out, post-renovation, or seasonal refresh. Nothing missed.',
-    canonical: 'https://neatedgecleaning.com/services/deep-cleaning',
+    canonical: 'https://www.neatedgecleaning.com/services/deep-cleaning',
   },
   '/services/end-of-tenancy-cleaning': {
     title: 'End of Tenancy Cleaning | Landlord & Agent Approved | Neatedge',
     description: 'Professional end-of-tenancy cleaning for property handovers. Documented with photos & checklists. £5M insured. Landlord & agent preferred.',
-    canonical: 'https://neatedgecleaning.com/services/end-of-tenancy-cleaning',
+    canonical: 'https://www.neatedgecleaning.com/services/end-of-tenancy-cleaning',
   },
   '/services/office-cleaning': {
     title: 'Office Cleaning in Heathrow, Hayes, West Drayton & Uxbridge',
     description: 'Request a recurring office cleaning quote in Heathrow, Hayes, West Drayton or Uxbridge. Tell Neatedge Cleaning your postcode, schedule and cleaning needs.',
-    canonical: 'https://neatedgecleaning.com/services/office-cleaning',
+    canonical: 'https://www.neatedgecleaning.com/services/office-cleaning',
   },
   '/contact': {
     title: 'Contact Neatedge Cleaning | Get a Quote | 07414 451722',
     description: 'Get in touch for a free cleaning estimate. Phone, email, form, or WhatsApp. We respond within 24 hours.',
-    canonical: 'https://neatedgecleaning.com/contact',
+    canonical: 'https://www.neatedgecleaning.com/contact',
   },
 };
 
@@ -94,13 +94,13 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
  */
 export function generateCanonicalUrl(pathname?: string): string {
   if (!pathname || pathname === '/') {
-    return 'https://neatedgecleaning.com/';
+    return 'https://www.neatedgecleaning.com/';
   }
   // Remove trailing slash if present
   const cleanPath = pathname.endsWith('/') && pathname !== '/'
     ? pathname.slice(0, -1)
     : pathname;
-  return `https://neatedgecleaning.com${cleanPath}`;
+  return `https://www.neatedgecleaning.com${cleanPath}`;
 }
 
 /**
@@ -185,8 +185,8 @@ export function generateOrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Neatedge Cleaning Ltd',
-    url: 'https://neatedgecleaning.com/',
-    logo: 'https://neatedgecleaning.com/logo.png',
+    url: 'https://www.neatedgecleaning.com/',
+    logo: 'https://www.neatedgecleaning.com/logo.png',
     description:
       'Professional residential, commercial and property cleaning across West London.',
     sameAs: [
@@ -215,7 +215,7 @@ export function generateLocalBusinessSchema() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: 'Neatedge Cleaning Ltd',
-    image: 'https://neatedgecleaning.com/hero-image.jpg',
+    image: 'https://www.neatedgecleaning.com/hero-image.jpg',
     description: 'Professional residential, commercial and property cleaning',
     address: {
       '@type': 'PostalAddress',
@@ -225,7 +225,7 @@ export function generateLocalBusinessSchema() {
     },
     telephone: '+447414451722',
     email: 'info@neatedgecleaning.com',
-    url: 'https://neatedgecleaning.com/',
+    url: 'https://www.neatedgecleaning.com/',
     priceRange: '$$',
     sameAs: [
       'https://www.instagram.com/neatedgecleaning',
@@ -251,7 +251,7 @@ export function generateServiceSchema(
     provider: {
       '@type': 'Organization',
       name: 'Neatedge Cleaning Ltd',
-      url: 'https://neatedgecleaning.com/',
+      url: 'https://www.neatedgecleaning.com/',
     },
     areaServed: serviceArea || 'West London, UK',
     serviceType: 'Cleaning Service',
