@@ -162,7 +162,7 @@ export const Footer: React.FC = () => {
               Instagram
             </a>
             <a
-              href="https://linkedin.com/company/neatedge-cleaning"
+              href="https://linkedin.com/company/neatedge-cleaning-ltd"
               target="_blank"
               rel="noopener noreferrer"
               className="text-brand-gold hover:text-white transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white rounded px-2 py-1"

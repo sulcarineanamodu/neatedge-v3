@@ -191,7 +191,7 @@ export function generateOrganizationSchema() {
       'Professional residential, commercial and property cleaning across West London.',
     sameAs: [
       'https://www.instagram.com/neatedgecleaning',
-      'https://www.linkedin.com/company/neatedge-cleaning',
+      'https://www.linkedin.com/company/neatedge-cleaning-ltd',
     ],
     contactPoint: {
       '@type': 'ContactPoint',
@@ -229,7 +229,7 @@ export function generateLocalBusinessSchema() {
     priceRange: '$$',
     sameAs: [
       'https://www.instagram.com/neatedgecleaning',
-      'https://www.linkedin.com/company/neatedge-cleaning',
+      'https://www.linkedin.com/company/neatedge-cleaning-ltd',
     ],
     serviceType: ['Residential Cleaning', 'Commercial Cleaning'],
   };
