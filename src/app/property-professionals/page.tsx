@@ -24,7 +24,7 @@ export default function PropertyProfessionalsPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Cleaning Solutions for Property Professionals</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">For estate agents, letting agents, landlords, and property managers across West London. Quick turnaround, discretion guaranteed.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=property-partnership" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Discuss a Partnership</a>
+              <a href="/contact?enquiry=property-partnership" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Discuss a Partnership</a>
               <a href="/contact?enquiry=property-cleaning" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Get a Quote</a>
             </div>
           </div>
@@ -34,15 +34,15 @@ export default function PropertyProfessionalsPage() {
       <section className="bg-gray-100 py-8 px-4">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-around gap-6">
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">£5M</p>
+            <p className="text-3xl font-bold text-[#0B3236]">£5M</p>
             <p className="text-gray-700">Public Liability Insurance</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">Quick Turnaround</p>
+            <p className="text-3xl font-bold text-[#0B3236]">Quick Turnaround</p>
             <p className="text-gray-700">24-48 Hour Response</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">Discretion</p>
+            <p className="text-3xl font-bold text-[#0B3236]">Discretion</p>
             <p className="text-gray-700">Professional Service</p>
           </div>
         </div>
@@ -50,7 +50,7 @@ export default function PropertyProfessionalsPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12 font-cinzel">Tailored Solutions by Role</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12 font-cinzel">Tailored Solutions by Role</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
               { title: "Estate Agents", items: ["Deep clean before property photography", "Rapid turnaround between viewings", "Post-exchange professional refresh"] },
@@ -75,7 +75,7 @@ export default function PropertyProfessionalsPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12 font-cinzel">Common Questions</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12 font-cinzel">Common Questions</h2>
           <div className="space-y-6">
             {[
               { q: "How quickly can you do turnaround cleaning?", a: "We offer 24-48 hour turnaround for most bookings. Urgent requests discussed on a case-by-case basis." },
@@ -85,7 +85,7 @@ export default function PropertyProfessionalsPage() {
               { q: "Do you work weekends?", a: "Yes. Weekend and evening slots available for turnaround cleaning between tenancies." },
             ].map((item, idx) => (
               <div key={idx} className="border-l-4 border-brand-gold pl-6">
-                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2">{item.q}</h3>
                 <p className="text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -95,7 +95,7 @@ export default function PropertyProfessionalsPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Partnership Benefits</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Partnership Benefits</h2>
           <div className="space-y-6">
             {[
               { title: "Dedicated Support", text: "Your own point of contact for consistency and faster decisions." },
@@ -104,9 +104,9 @@ export default function PropertyProfessionalsPage() {
               { title: "Professional Standards", text: "Insured, with documentation on request." },
             ].map((benefit) => (
               <div key={benefit.title} className="flex gap-4">
-                <div className="w-12 h-12 bg-[#CC2946] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">✓</div>
+                <div className="w-12 h-12 bg-[#D9B32B] !text-brand-navy rounded-full flex items-center justify-center font-bold flex-shrink-0">✓</div>
                 <div>
-                  <h3 className="font-bold text-[#102B4E] mb-1">{benefit.title}</h3>
+                  <h3 className="font-bold text-[#0B3236] mb-1">{benefit.title}</h3>
                   <p className="text-gray-700">{benefit.text}</p>
                 </div>
               </div>
@@ -121,7 +121,7 @@ export default function PropertyProfessionalsPage() {
           <p className="text-lg text-gray-100 mb-8">Let's discuss how Neatedge can support your portfolio.</p>
           <p className="text-lg text-grey-light mb-8">Let's discuss how we can support your property management portfolio.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact?enquiry=property-partnership" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Schedule a Consultation</a>
+            <a href="/contact?enquiry=property-partnership" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Schedule a Consultation</a>
             <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>

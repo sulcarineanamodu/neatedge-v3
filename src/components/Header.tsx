@@ -75,13 +75,13 @@ export const Header: React.FC<{ logoSrc?: string }> = ({ logoSrc }) => {
 
         <div className="hidden items-center gap-4 whitespace-nowrap lg:flex">
           <a href="tel:07414451722" className={link}>07414 451722</a>
-          <a href="/contact?enquiry=estimate" className="rounded bg-brand-gold px-5 py-3 font-semibold !text-white hover:brightness-90">
+          <a href="/contact?enquiry=estimate" className="rounded bg-brand-gold px-5 py-3 font-semibold !text-brand-navy hover:brightness-90">
             Get a free quote
           </a>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
-          <a href="tel:07414451722" className="rounded bg-brand-gold px-4 py-2 font-semibold !text-white" aria-label="Call 07414 451722">
+          <a href="tel:07414451722" className="rounded bg-brand-gold px-4 py-2 font-semibold !text-brand-navy" aria-label="Call 07414 451722">
             Call
           </a>
           <button
@@ -104,7 +104,7 @@ export const Header: React.FC<{ logoSrc?: string }> = ({ logoSrc }) => {
               {l.label}
             </a>
           ))}
-          <a href="/contact?enquiry=estimate" onClick={closeMenu} className="mt-3 block rounded bg-brand-gold py-3 text-center font-semibold !text-white">
+          <a href="/contact?enquiry=estimate" onClick={closeMenu} className="mt-3 block rounded bg-brand-gold py-3 text-center font-semibold !text-brand-navy">
             Get a free quote
           </a>
         </div>

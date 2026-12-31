@@ -27,7 +27,7 @@ export const CONTACT_SUCCESS_MESSAGE =
   "Thanks. We've received your enquiry and will be in touch about your cleaning needs.";
 
 const inputClass =
-  'w-full px-4 py-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#102B4E] focus:border-[#102B4E] text-base';
+  'w-full px-4 py-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#0B3236] focus:border-[#0B3236] text-base';
 
 export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry: string }) {
   const [values, setValues] = useState<Values>({
@@ -137,11 +137,11 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
         className="bg-white p-6 sm:p-8 rounded shadow border-l-4 border-green-600 focus:outline-none"
         data-testid="contact-success"
       >
-        <h3 className="text-2xl font-bold text-[#102B4E] mb-3">Enquiry received</h3>
+        <h3 className="text-2xl font-bold text-[#0B3236] mb-3">Enquiry received</h3>
         <p className="text-gray-700">{CONTACT_SUCCESS_MESSAGE}</p>
         <p className="text-gray-700 mt-4">
           Need to talk sooner? Call{' '}
-          <a href="tel:07414451722" className="font-semibold text-[#102B4E] underline">
+          <a href="tel:07414451722" className="font-semibold text-[#0B3236] underline">
             07414 451722
           </a>
           .
@@ -200,7 +200,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
       )}
 
       <div>
-        <label htmlFor="contact-enquiry" className="block text-sm font-medium text-[#102B4E] mb-1">
+        <label htmlFor="contact-enquiry" className="block text-sm font-medium text-[#0B3236] mb-1">
           Enquiry type <span aria-hidden="true">*</span>
         </label>
         <select
@@ -230,7 +230,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
 
       <div className="grid md:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="contact-name" className="block text-sm font-medium text-[#102B4E] mb-1">
+          <label htmlFor="contact-name" className="block text-sm font-medium text-[#0B3236] mb-1">
             Your name <span aria-hidden="true">*</span>
           </label>
           <input id="contact-name" name="name" type="text" autoComplete="name" required aria-required="true"
@@ -239,7 +239,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
           {fieldError('name')}
         </div>
         <div>
-          <label htmlFor="contact-email" className="block text-sm font-medium text-[#102B4E] mb-1">
+          <label htmlFor="contact-email" className="block text-sm font-medium text-[#0B3236] mb-1">
             Email address <span aria-hidden="true">*</span>
           </label>
           <input id="contact-email" name="email" type="email" inputMode="email" autoComplete="email" required aria-required="true"
@@ -248,7 +248,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
           {fieldError('email')}
         </div>
         <div>
-          <label htmlFor="contact-telephone" className="block text-sm font-medium text-[#102B4E] mb-1">
+          <label htmlFor="contact-telephone" className="block text-sm font-medium text-[#0B3236] mb-1">
             Phone <span className="font-normal text-gray-600">(optional)</span>
           </label>
           <input id="contact-telephone" name="telephone" type="tel" inputMode="tel" autoComplete="tel"
@@ -257,7 +257,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
           {fieldError('telephone')}
         </div>
         <div>
-          <label htmlFor="contact-postcode" className="block text-sm font-medium text-[#102B4E] mb-1">
+          <label htmlFor="contact-postcode" className="block text-sm font-medium text-[#0B3236] mb-1">
             Postcode <span aria-hidden="true">*</span>
           </label>
           <input id="contact-postcode" name="postcode" type="text" autoComplete="postal-code" autoCapitalize="characters" required aria-required="true"
@@ -269,7 +269,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
       </div>
 
       <div>
-        <label htmlFor="contact-property" className="block text-sm font-medium text-[#102B4E] mb-1">
+        <label htmlFor="contact-property" className="block text-sm font-medium text-[#0B3236] mb-1">
           Property type <span className="font-normal text-gray-600">(optional)</span>
         </label>
         <input id="contact-property" name="property" type="text" placeholder="e.g. 2-bed flat, shop, dental practice"
@@ -279,7 +279,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
       </div>
 
       <div>
-        <label htmlFor="contact-message" className="block text-sm font-medium text-[#102B4E] mb-1">
+        <label htmlFor="contact-message" className="block text-sm font-medium text-[#0B3236] mb-1">
           Tell us about your cleaning needs <span className="font-normal text-gray-600">(optional)</span>
         </label>
         <textarea id="contact-message" name="message" rows={4} placeholder="What cleaning are you looking for, and when?"
@@ -305,7 +305,7 @@ export default function GeneralEnquiryForm({ initialEnquiry }: { initialEnquiry:
         type="submit"
         disabled={status === 'submitting'}
         aria-disabled={status === 'submitting'}
-        className="w-full bg-brand-gold text-white font-semibold py-3 rounded hover:brightness-90 transition-colors disabled:opacity-60 disabled:cursor-wait focus:outline-none focus:ring-2 focus:ring-[#102B4E] focus:ring-offset-2"
+        className="w-full bg-brand-gold !text-brand-navy font-semibold py-3 rounded hover:brightness-90 transition-colors disabled:opacity-60 disabled:cursor-wait focus:outline-none focus:ring-2 focus:ring-[#0B3236] focus:ring-offset-2"
       >
         {status === 'submitting' ? 'Sending…' : 'Send Enquiry'}
       </button>

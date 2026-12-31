@@ -23,7 +23,7 @@ export default function ServicesPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Professional Cleaning Services Across West London</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Explore residential, commercial and property cleaning services for homes, businesses, landlords and property professionals across West London.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Get a Cleaning Estimate</a>
+              <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Get a Cleaning Estimate</a>
               <a href="/contact?enquiry=commercial-survey" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Book a Free Site Survey</a>
             </div>
           </div>
@@ -33,14 +33,14 @@ export default function ServicesPage() {
       {/* Breadcrumbs */}
       <section className="bg-gray-50 py-3 px-4">
         <div className="max-w-6xl mx-auto text-sm text-gray-600">
-          <a href="/" className="hover:text-[#102B4E]">Home</a> / <span className="text-gray-900">Services</span>
+          <a href="/" className="hover:text-[#0B3236]">Home</a> / <span className="text-gray-900">Services</span>
         </div>
       </section>
 
       {/* Priority Services */}
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-4">Most Requested Services</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-4">Most Requested Services</h2>
           <p className="text-gray-700 mb-12">Our most popular cleaning services, trusted by homeowners and businesses across West London.</p>
           <div className="grid md:grid-cols-2 gap-6">
             {[
@@ -50,9 +50,9 @@ export default function ServicesPage() {
               { title: "Carpet Cleaning", desc: "Professional carpet cleaning for dirt and stains.", link: "/services/carpet-cleaning" },
             ].map((service) => (
               <a key={service.title} href={service.link} className="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-lg border border-blue-200 hover:shadow-lg transition-shadow">
-                <h3 className="text-2xl font-bold text-[#102B4E] mb-3">{service.title}</h3>
+                <h3 className="text-2xl font-bold text-[#0B3236] mb-3">{service.title}</h3>
                 <p className="text-gray-700 mb-4">{service.desc}</p>
-                <span className="inline-block text-[#CC2946] font-semibold">Learn more →</span>
+                <span className="inline-block text-[#14666D] font-semibold">Learn more →</span>
               </a>
             ))}
           </div>
@@ -62,7 +62,7 @@ export default function ServicesPage() {
       {/* Residential Services */}
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Residential Cleaning Services</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Residential Cleaning Services</h2>
           <div className="grid md:grid-cols-3 gap-6 mb-8">
             {[
               { title: "Regular Domestic Cleaning", desc: "Weekly, fortnightly or monthly maintenance cleaning. Keep your home fresh and tidy year-round." },
@@ -73,14 +73,14 @@ export default function ServicesPage() {
               { title: "Spring & Seasonal Cleans", desc: "Annual deep clean to refresh your home. Perfect for spring, autumn or before guests arrive." },
             ].map((service) => (
               <div key={service.title} className="bg-white p-6 rounded border border-gray-200 hover:shadow-lg">
-                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{service.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2 text-lg">{service.title}</h3>
                 <p className="text-gray-700 text-sm mb-4">{service.desc}</p>
-                <a href="/contact?enquiry=residential-estimate" className="inline-block text-[#CC2946] font-semibold text-sm hover:text-[#102B4E]">Get a quote →</a>
+                <a href="/contact?enquiry=residential-estimate" className="inline-block text-[#14666D] font-semibold text-sm hover:text-[#0B3236]">Get a quote →</a>
               </div>
             ))}
           </div>
           <div className="text-center">
-            <a href="/residential" className="inline-block bg-[#102B4E] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View All Residential Services</a>
+            <a href="/residential" className="inline-block bg-[#0B3236] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View All Residential Services</a>
           </div>
         </div>
       </section>
@@ -88,7 +88,7 @@ export default function ServicesPage() {
       {/* Commercial Services */}
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Commercial & Business Cleaning</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Commercial & Business Cleaning</h2>
           <div className="grid md:grid-cols-3 gap-6 mb-8">
             {[
               { title: "Retail Space Cleaning", desc: "Keep your shop clean and welcoming for customers. Daily, weekly or bespoke schedules." },
@@ -99,14 +99,14 @@ export default function ServicesPage() {
               { title: "Flexible Scheduling", desc: "Early morning, evening or weekend cleaning by arrangement." },
             ].map((service) => (
               <div key={service.title} className="bg-white p-6 rounded border border-gray-200 hover:shadow-lg">
-                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{service.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2 text-lg">{service.title}</h3>
                 <p className="text-gray-700 text-sm mb-4">{service.desc}</p>
-                <a href="/contact?enquiry=commercial-quote" className="inline-block text-[#CC2946] font-semibold text-sm hover:text-[#102B4E]">Get a quote →</a>
+                <a href="/contact?enquiry=commercial-quote" className="inline-block text-[#14666D] font-semibold text-sm hover:text-[#0B3236]">Get a quote →</a>
               </div>
             ))}
           </div>
           <div className="text-center">
-            <a href="/commercial" className="inline-block bg-[#102B4E] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View All Commercial Services</a>
+            <a href="/commercial" className="inline-block bg-[#0B3236] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View All Commercial Services</a>
           </div>
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function ServicesPage() {
       {/* Property & Landlord Services */}
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Services for Property Professionals</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Services for Property Professionals</h2>
           <div className="grid md:grid-cols-3 gap-6 mb-8">
             {[
               { title: "Estate Agent Cleaning", desc: "Rapid turnaround before viewings. Deep clean and photo-ready finish." },
@@ -125,14 +125,14 @@ export default function ServicesPage() {
               { title: "Professional Standards", desc: "Insured service with documentation on request." },
             ].map((service) => (
               <div key={service.title} className="bg-white p-6 rounded border border-gray-200 hover:shadow-lg">
-                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{service.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2 text-lg">{service.title}</h3>
                 <p className="text-gray-700 text-sm mb-4">{service.desc}</p>
-                <a href="/contact?enquiry=property-partnership" className="inline-block text-[#CC2946] font-semibold text-sm hover:text-[#102B4E]">Discuss partnership →</a>
+                <a href="/contact?enquiry=property-partnership" className="inline-block text-[#14666D] font-semibold text-sm hover:text-[#0B3236]">Discuss partnership →</a>
               </div>
             ))}
           </div>
           <div className="text-center">
-            <a href="/property-professionals" className="inline-block bg-[#102B4E] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View Property Professional Services</a>
+            <a href="/property-professionals" className="inline-block bg-[#0B3236] text-white font-semibold px-8 py-3 rounded hover:bg-[#003366]">View Property Professional Services</a>
           </div>
         </div>
       </section>
@@ -140,7 +140,7 @@ export default function ServicesPage() {
       {/* How We Estimate */}
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">How Neatedge Estimates Your Cleaning Job</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">How Neatedge Estimates Your Cleaning Job</h2>
           <div className="space-y-8">
             {[
               { num: 1, title: "You Contact Us", text: "Tell us about your property, the service you need, and your location. Phone, email or online form." },
@@ -150,9 +150,9 @@ export default function ServicesPage() {
               { num: 5, title: "Schedule Your Clean", text: "If you agree, we schedule the work at a time that suits you. Flexible and straightforward." },
             ].map((step) => (
               <div key={step.num} className="flex gap-6">
-                <div className="w-16 h-16 bg-[#CC2946] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 text-lg">{step.num}</div>
+                <div className="w-16 h-16 bg-[#D9B32B] !text-brand-navy rounded-full flex items-center justify-center font-bold flex-shrink-0 text-lg">{step.num}</div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#102B4E] mb-2">{step.title}</h3>
+                  <h3 className="text-xl font-bold text-[#0B3236] mb-2">{step.title}</h3>
                   <p className="text-gray-700">{step.text}</p>
                 </div>
               </div>
@@ -164,7 +164,7 @@ export default function ServicesPage() {
       {/* Customer Journey */}
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">What Type of Customer Are You?</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">What Type of Customer Are You?</h2>
           <p className="text-gray-700 mb-12 text-center">Find the services and information most relevant to your situation.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {[
@@ -172,10 +172,10 @@ export default function ServicesPage() {
               { title: "Business Owner", desc: "Office cleaning, retail space cleaning, flexible commercial contracts.", link: "/commercial" },
               { title: "Property Professional", desc: "End of tenancy, landlord support, estate agent services, Airbnb cleaning.", link: "/property-professionals" },
             ].map((journey) => (
-              <a key={journey.title} href={journey.link} className="bg-white p-8 rounded border-2 border-[#102B4E] hover:bg-blue-50 transition-colors">
-                <h3 className="text-2xl font-bold text-[#102B4E] mb-4">{journey.title}</h3>
+              <a key={journey.title} href={journey.link} className="bg-white p-8 rounded border-2 border-[#0B3236] hover:bg-blue-50 transition-colors">
+                <h3 className="text-2xl font-bold text-[#0B3236] mb-4">{journey.title}</h3>
                 <p className="text-gray-700 mb-6">{journey.desc}</p>
-                <span className="inline-block text-[#CC2946] font-semibold">Explore services →</span>
+                <span className="inline-block text-[#14666D] font-semibold">Explore services →</span>
               </a>
             ))}
           </div>
@@ -185,17 +185,17 @@ export default function ServicesPage() {
       {/* West London Coverage */}
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-8">Service Coverage Across West London</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-8">Service Coverage Across West London</h2>
           <p className="text-gray-700 mb-6">We serve Uxbridge, West Drayton, Hayes, Hillingdon and surrounding areas including Ealing, Richmond, Staines and the M25 corridor.</p>
           <p className="text-gray-700 mb-6">Our local base means faster response times, better knowledge of the area, and genuine accountability to the communities we serve.</p>
-          <a href="/areas" className="inline-block bg-[#102B4E] text-white font-semibold px-6 py-3 rounded hover:bg-[#003366]">View All Service Areas</a>
+          <a href="/areas" className="inline-block bg-[#0B3236] text-white font-semibold px-6 py-3 rounded hover:bg-[#003366]">View All Service Areas</a>
         </div>
       </section>
 
       {/* Services FAQ */}
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Frequently Asked Questions</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Frequently Asked Questions</h2>
           <div className="space-y-6">
             {[
               { q: "Which service is right for me?", a: "Depends on your needs. Homeowners typically choose regular cleaning, deep cleans, or end-of-tenancy. Businesses prefer commercial contracts. Property professionals use end-of-tenancy and landlord services." },
@@ -206,7 +206,7 @@ export default function ServicesPage() {
               { q: "What if I'm not satisfied with the cleaning?", a: "We stand behind our work. If you're not happy, contact us and we'll return to make it right at no extra cost." },
             ].map((item, idx) => (
               <div key={idx} className="bg-white p-6 rounded border border-gray-200">
-                <h3 className="font-bold text-[#102B4E] mb-3 text-lg">{item.q}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-3 text-lg">{item.q}</h3>
                 <p className="text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -215,12 +215,12 @@ export default function ServicesPage() {
       </section>
 
       {/* Final CTA */}
-      <section className="bg-[#102B4E] text-white py-16 px-4">
+      <section className="bg-[#0B3236] text-white py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4">Ready to Book Your Cleaning Service?</h2>
           <p className="text-lg text-gray-100 mb-8">Get a free quote or book a site survey. No obligation, no hidden costs.</p>
           <div className="flex gap-4 justify-center">
-            <a href="/contact?enquiry=estimate" className="inline-block bg-[#CC2946] !text-white font-semibold px-8 py-3 rounded hover:brightness-90">Get a Free Quote</a>
+            <a href="/contact?enquiry=estimate" className="inline-block bg-[#D9B32B] !text-brand-navy font-semibold px-8 py-3 rounded hover:brightness-90">Get a Free Quote</a>
             <a href="tel:07414451722" className="inline-block border-2 border-white !text-white font-semibold px-8 py-3 rounded hover:bg-white hover:!text-brand-navy">Call 07414 451722</a>
           </div>
         </div>

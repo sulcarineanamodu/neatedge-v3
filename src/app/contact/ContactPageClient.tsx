@@ -17,7 +17,7 @@ export default function ContactPageClient() {
         <div className="max-w-2xl mx-auto">
           {officeEnquiry ? (
             <>
-              <h2 id="office-quote-heading" className="text-3xl sm:text-4xl font-bold text-center text-[#102B4E] mb-4 font-cinzel">
+              <h2 id="office-quote-heading" className="text-3xl sm:text-4xl font-bold text-center text-[#0B3236] mb-4 font-cinzel">
                 {officeEnquiry === OFFICE_SURVEY_ENQUIRY ? "Book an Office Site Survey" : "Get a Recurring Office Cleaning Quote"}
               </h2>
               <p className="text-center text-gray-700 mb-8">Tell us where your office is, how often you need cleaning and when we can access the premises.</p>
@@ -25,7 +25,7 @@ export default function ContactPageClient() {
             </>
           ) : (
             <>
-            <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-8 font-cinzel">Send Us Your Details</h2>
+            <h2 className="text-4xl font-bold text-center text-[#0B3236] mb-8 font-cinzel">Send Us Your Details</h2>
             <p className="text-center text-gray-700 mb-8">Fill out the form below and we'll respond within 24 hours with a quote or to discuss your needs.</p>
 
             <GeneralEnquiryForm initialEnquiry={enquiry} />
@@ -55,7 +55,7 @@ export default function ContactPageClient() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>{officeEnquiry ? "Office Cleaning Quote" : "Get in Touch With Neatedge"}</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">{officeEnquiry ? "Share your office postcode, preferred frequency and cleaning window, and we'll confirm availability and discuss your quote." : "Have a question? Ready to book? We'd love to hear from you."}</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="#contact-form" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">{officeEnquiry ? "Start Your Quote" : "Send a Message"}</a>
+              <a href="#contact-form" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">{officeEnquiry ? "Start Your Quote" : "Send a Message"}</a>
               <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
@@ -66,7 +66,7 @@ export default function ContactPageClient() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Contact Options</h2>
+          <h2 className="text-4xl font-bold text-center text-[#0B3236] mb-12 font-cinzel">Contact Options</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: "Call Us", phone: "07414 451722", hours: ["Mon–Fri: 8am–6pm", "Sat: 10am–4pm", "Sun: Closed"] },
@@ -74,7 +74,7 @@ export default function ContactPageClient() {
               { title: "Message Us", note: "WhatsApp for quick inquiries" },
             ].map((method, idx) => (
               <div key={idx} className="bg-white p-6 rounded shadow">
-                <h3 className="font-bold text-[#102B4E] mb-4 text-lg">{method.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-4 text-lg">{method.title}</h3>
                 {method.phone && <p className="text-lg font-semibold text-brand-gold mb-2">{method.phone}</p>}
                 {method.email && <p className="text-lg font-semibold text-brand-gold mb-2">{method.email}</p>}
                 {method.hours && <div className="text-sm text-gray-700 space-y-1">{method.hours.map((h, i) => <p key={i}>{h}</p>)}</div>}
@@ -87,12 +87,12 @@ export default function ContactPageClient() {
 
       <section className="bg-gray-100 py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-8 font-cinzel">Business Hours</h2>
+          <h2 className="text-4xl font-bold text-center text-[#0B3236] mb-8 font-cinzel">Business Hours</h2>
           <div className="bg-white p-8 rounded shadow max-w-2xl mx-auto">
             <div className="space-y-4">
-              <div className="flex justify-between"><p className="font-medium text-[#102B4E]">Monday–Friday</p><p className="text-gray-700">8am–6pm</p></div>
-              <div className="flex justify-between"><p className="font-medium text-[#102B4E]">Saturday</p><p className="text-gray-700">10am–4pm</p></div>
-              <div className="flex justify-between"><p className="font-medium text-[#102B4E]">Sunday</p><p className="text-gray-700">Closed (enquiries via email/form welcome)</p></div>
+              <div className="flex justify-between"><p className="font-medium text-[#0B3236]">Monday–Friday</p><p className="text-gray-700">8am–6pm</p></div>
+              <div className="flex justify-between"><p className="font-medium text-[#0B3236]">Saturday</p><p className="text-gray-700">10am–4pm</p></div>
+              <div className="flex justify-between"><p className="font-medium text-[#0B3236]">Sunday</p><p className="text-gray-700">Closed (enquiries via email/form welcome)</p></div>
             </div>
           </div>
         </div>
@@ -102,7 +102,7 @@ export default function ContactPageClient() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">What to Expect</h2>
+          <h2 className="text-4xl font-bold text-center text-[#0B3236] mb-12 font-cinzel">What to Expect</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { step: 1, title: 'Submit Your Inquiry or Call Us', desc: 'Tell us what you need or speak to us directly.' },
@@ -111,7 +111,7 @@ export default function ContactPageClient() {
             ].map((item) => (
               <div key={item.step} className="text-center">
                 <div className="w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">{item.step}</div>
-                <h3 className="font-bold text-[#102B4E] mb-2">{item.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2">{item.title}</h3>
                 <p className="text-sm text-gray-700">{item.desc}</p>
               </div>
             ))}
@@ -121,7 +121,7 @@ export default function ContactPageClient() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Frequently Asked Questions</h2>
+          <h2 className="text-4xl font-bold text-center text-[#0B3236] mb-12 font-cinzel">Frequently Asked Questions</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { q: "How quickly do you respond to inquiries?", a: "We aim to respond within 24 hours." },
@@ -130,7 +130,7 @@ export default function ContactPageClient() {
               { q: "Do you offer emergency cleaning?", a: "Yes. Call us for urgent requests. We often accommodate rush jobs within 24-48 hours." },
             ].map((item, idx) => (
               <div key={idx} className="bg-gray-100 p-6 rounded border-l-4 border-brand-gold">
-                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2">{item.q}</h3>
                 <p className="text-sm text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -143,7 +143,7 @@ export default function ContactPageClient() {
           <h2 className="text-4xl font-bold mb-4 font-cinzel">Ready to Get Started?</h2>
           <p className="text-lg mb-8 text-grey-light">Get in touch today. We'll discuss your cleaning needs and provide a free quote within 24 hours.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:07414451722" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Call 07414 451722</a>
+            <a href="tel:07414451722" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Call 07414 451722</a>
             <a href="mailto:info@neatedgecleaning.com" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Email Us</a>
           </div>
         </div>

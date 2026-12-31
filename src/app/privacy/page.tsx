@@ -9,7 +9,7 @@ const LAST_UPDATED = '14 December 2026';
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-10">
-      <h2 className="text-2xl font-bold text-[#102B4E] mb-3">{title}</h2>
+      <h2 className="text-2xl font-bold text-[#0B3236] mb-3">{title}</h2>
       <div className="space-y-3 text-gray-700 leading-relaxed">{children}</div>
     </section>
   );
@@ -34,8 +34,8 @@ export default function PrivacyPage() {
           </p>
           <p>
             We are the controller of the personal information described here. You can contact us about privacy at{' '}
-            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#102B4E]">info@neatedgecleaning.com</a> or on{' '}
-            <a href="tel:07414451722" className="underline text-[#102B4E]">07414 451722</a>.
+            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#0B3236]">info@neatedgecleaning.com</a> or on{' '}
+            <a href="tel:07414451722" className="underline text-[#0B3236]">07414 451722</a>.
           </p>
         </Section>
 
@@ -119,7 +119,7 @@ export default function PrivacyPage() {
           </ul>
           <p>
             Some rights only apply in certain situations. To use any of them, email{' '}
-            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#102B4E]">info@neatedgecleaning.com</a>. We will
+            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#0B3236]">info@neatedgecleaning.com</a>. We will
             respond within one month.
           </p>
         </Section>
@@ -127,12 +127,12 @@ export default function PrivacyPage() {
         <Section title="How to complain">
           <p>
             If you are unhappy with how we have handled your personal information, please complain to us first by emailing{' '}
-            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#102B4E]">info@neatedgecleaning.com</a> with
+            <a href="mailto:info@neatedgecleaning.com" className="underline text-[#0B3236]">info@neatedgecleaning.com</a> with
             &ldquo;Data protection complaint&rdquo; in the subject line. We will acknowledge your complaint and tell you the outcome.
           </p>
           <p>
             You can also complain to the Information Commissioner&rsquo;s Office (ICO), the UK data protection regulator, at{' '}
-            <a href="https://ico.org.uk/make-a-complaint/" className="underline text-[#102B4E]" target="_blank" rel="noopener noreferrer">
+            <a href="https://ico.org.uk/make-a-complaint/" className="underline text-[#0B3236]" target="_blank" rel="noopener noreferrer">
               ico.org.uk/make-a-complaint
             </a>{' '}
             or on 0303 123 1113.

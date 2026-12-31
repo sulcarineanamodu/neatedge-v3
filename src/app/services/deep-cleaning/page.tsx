@@ -25,7 +25,7 @@ export default function DeepCleaningPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Deep Cleaning in West Drayton, Uxbridge &amp; Hayes</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Thorough, detailed cleaning of every corner. From baseboards to ceiling fans. Nothing missed.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=deep-cleaning-quote" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Book Your Deep Clean</a>
+              <a href="/contact?enquiry=deep-cleaning-quote" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Book Your Deep Clean</a>
               <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call Us</a>
             </div>
           </div>
@@ -35,15 +35,15 @@ export default function DeepCleaningPage() {
       <section className="bg-gray-100 py-8 px-4">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-around gap-6">
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">£5M</p>
+            <p className="text-3xl font-bold text-[#0B3236]">£5M</p>
             <p className="text-gray-700">Public Liability Insurance</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">Professional Grade</p>
+            <p className="text-3xl font-bold text-[#0B3236]">Professional Grade</p>
             <p className="text-gray-700">Equipment & Techniques</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">West London</p>
+            <p className="text-3xl font-bold text-[#0B3236]">West London</p>
             <p className="text-gray-700">Local, Founder-Led</p>
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function DeepCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-8">When Your Home Needs More Than a Regular Clean</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-8">When Your Home Needs More Than a Regular Clean</h2>
           <p className="text-gray-700 mb-6">A deep clean isn't about surface tidiness. It's about restoring your home to a level of cleanliness that regular weekly cleaning can't achieve.</p>
           <p className="text-gray-700 mb-6">Deep cleaning targets the dirt, dust, and grime that accumulate over months or years. Behind radiators, inside ovens, beneath sofas, inside grout lines, on top of cupboards — anywhere dust settles and regular cleaning misses.</p>
           <p className="text-gray-700">We use professional-grade equipment, specialist cleaning solutions, and techniques designed to lift dirt that's set in. The result: a home that genuinely feels fresh and clean, not just tidy.</p>
@@ -62,7 +62,7 @@ export default function DeepCleaningPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">What Makes a Deep Clean Different</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">What Makes a Deep Clean Different</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {[
               { title: "Grout and Tiles", desc: "Grout lines and tiles scrubbed clean in kitchens and bathrooms." },
@@ -73,7 +73,7 @@ export default function DeepCleaningPage() {
               { title: "Window Tracks & Frames", desc: "Window frames and tracks cleaned deeply. Blind slats wiped individually. Glass cleaned to sparkle." },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded border border-gray-200">
-                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{item.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2 text-lg">{item.title}</h3>
                 <p className="text-gray-700">{item.desc}</p>
               </div>
             ))}
@@ -83,7 +83,7 @@ export default function DeepCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">When to Book a Deep Clean</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">When to Book a Deep Clean</h2>
           <div className="space-y-6">
             {[
               { title: "After Construction or Renovation", text: "Dust settles everywhere during work. A deep clean restores your home before you move back in." },
@@ -94,9 +94,9 @@ export default function DeepCleaningPage() {
               { title: "When Regular Cleaning Isn't Enough", text: "Every 6-12 months, homes benefit from deep cleaning to maintain hygiene and freshness." },
             ].map((item, idx) => (
               <div key={idx} className="flex gap-4">
-                <div className="w-12 h-12 bg-[#CC2946] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">✓</div>
+                <div className="w-12 h-12 bg-[#D9B32B] !text-brand-navy rounded-full flex items-center justify-center font-bold flex-shrink-0">✓</div>
                 <div>
-                  <h3 className="font-bold text-[#102B4E] mb-1">{item.title}</h3>
+                  <h3 className="font-bold text-[#0B3236] mb-1">{item.title}</h3>
                   <p className="text-gray-700">{item.text}</p>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export default function DeepCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-[#102B4E] mb-8">Deep Cleaning Questions</h2>
+          <h2 className="text-3xl font-bold text-[#0B3236] mb-8">Deep Cleaning Questions</h2>
           {[
             { q: 'How much does a deep clean cost?', a: 'Starting prices are £170 for a studio or 1 bed, £220 for 2 bed and £290 for 3 bed. Inside the oven is £40 extra. The final price is confirmed after we see photos.' },
             { q: 'Which areas do you cover?', a: 'West Drayton, Uxbridge, Hayes, Hillingdon and the Heathrow corridor.' },
@@ -115,7 +115,7 @@ export default function DeepCleaningPage() {
             { q: 'Are you insured?', a: 'Yes, we hold public liability insurance of up to £5 million.' },
           ].map((item) => (
             <div key={item.q} className="border-l-4 border-brand-gold pl-6 mb-6">
-              <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
+              <h3 className="font-bold text-[#0B3236] mb-2">{item.q}</h3>
               <p className="text-gray-700">{item.a}</p>
             </div>
           ))}
@@ -124,9 +124,9 @@ export default function DeepCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-4">Ready for a Real Deep Clean?</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-4">Ready for a Real Deep Clean?</h2>
           <p className="text-lg text-gray-700 mb-8">Let us restore your home to spotless. Book your deep clean today and feel the difference.</p>
-          <a href="/contact?enquiry=deep-cleaning-quote" className="inline-block bg-[#CC2946] !text-white font-semibold px-8 py-3 rounded hover:brightness-90">Book Your Deep Clean</a>
+          <a href="/contact?enquiry=deep-cleaning-quote" className="inline-block bg-[#D9B32B] !text-brand-navy font-semibold px-8 py-3 rounded hover:brightness-90">Book Your Deep Clean</a>
         </div>
       </section>
 

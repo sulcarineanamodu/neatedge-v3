@@ -9,12 +9,12 @@ export default function DeepCleanPrices() {
   return (
     <section id="prices" className="py-16 px-4">
       <div className="max-w-2xl mx-auto">
-        <h2 className="font-cinzel !text-3xl font-bold text-[#102B4E] mb-6">Deep Clean Starting Prices</h2>
+        <h2 className="font-cinzel !text-3xl font-bold text-[#0B3236] mb-6">Deep Clean Starting Prices</h2>
         <table className="w-full text-left">
           <tbody>
             {DEEP_CLEAN_PRICES.map(([size, price]) => (
               <tr key={size} className="border-b border-gray-200">
-                <th scope="row" className="py-4 font-semibold text-[#102B4E]">{size}</th>
+                <th scope="row" className="py-4 font-semibold text-[#0B3236]">{size}</th>
                 <td className="py-4 text-right text-gray-700">{price}</td>
               </tr>
             ))}

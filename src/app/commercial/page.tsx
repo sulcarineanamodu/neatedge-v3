@@ -24,7 +24,7 @@ export default function CommercialPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Professional Commercial Cleaning, Delivered Properly</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Reliable, discreet cleaning services that keep your business looking professional. Times arranged around your business hours.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=commercial-survey" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Book a Free Site Survey</a>
+              <a href="/contact?enquiry=commercial-survey" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Book a Free Site Survey</a>
               <a href="/contact?enquiry=commercial-quote" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Request a Quote</a>
             </div>
           </div>
@@ -34,15 +34,15 @@ export default function CommercialPage() {
       <section className="bg-gray-100 py-8 px-4">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-around gap-6">
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">£5M</p>
+            <p className="text-3xl font-bold text-[#0B3236]">£5M</p>
             <p className="text-gray-700">Public Liability Insurance</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">Flexible</p>
+            <p className="text-3xl font-bold text-[#0B3236]">Flexible</p>
             <p className="text-gray-700">Flexible Scheduling</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#102B4E]">Discreet</p>
+            <p className="text-3xl font-bold text-[#0B3236]">Discreet</p>
             <p className="text-gray-700">Professional Service</p>
           </div>
         </div>
@@ -50,8 +50,8 @@ export default function CommercialPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-4 font-cinzel">Recurring Cleaning — The Foundation of a Professional Workspace</h2>
-          <p className="text-lg text-gray-700 mb-12">Recurring cleaning is more effective than one-off deep cleans. We maintain your space consistently, adapt to your needs, and become a trusted extension of your team. Looking for regular cleaning for a single office? See our <a href="/services/office-cleaning" className="text-[#102B4E] font-semibold underline">office cleaning</a> page.</p>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-4 font-cinzel">Recurring Cleaning — The Foundation of a Professional Workspace</h2>
+          <p className="text-lg text-gray-700 mb-12">Recurring cleaning is more effective than one-off deep cleans. We maintain your space consistently, adapt to your needs, and become a trusted extension of your team. Looking for regular cleaning for a single office? See our <a href="/services/office-cleaning" className="text-[#0B3236] font-semibold underline">office cleaning</a> page.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: "Weekly", desc: "Regular maintenance for high-traffic areas. Ideal for active offices and retail." },
@@ -69,7 +69,7 @@ export default function CommercialPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12 font-cinzel">What's Typically Included</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12 font-cinzel">What's Typically Included</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[
               { title: "Desks & Workspaces", desc: "Surfaces, keyboards, phones, and high-touch areas." },
@@ -78,7 +78,7 @@ export default function CommercialPage() {
               { title: "Communal Spaces & Floors", desc: "Lobbies, corridors, and floor care appropriate to your surface." },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded border-t-4 border-brand-gold">
-                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{item.title}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2 text-lg">{item.title}</h3>
                 <p className="text-gray-700 text-sm">{item.desc}</p>
               </div>
             ))}
@@ -88,7 +88,7 @@ export default function CommercialPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12">Why Choose Neatedge</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12">Why Choose Neatedge</h2>
           <div className="space-y-6">
             {[
               { title: "Reliable Service", text: "Consistent, dependable cleaning on a schedule that fits your business." },
@@ -96,8 +96,8 @@ export default function CommercialPage() {
               { title: "Flexible Scheduling", text: "Early morning, evening, or weekend cleaning to minimize disruption." },
               { title: "Insured", text: "£5M public liability insurance covers accidental damage or loss." },
             ].map((item) => (
-              <div key={item.title} className="bg-white p-6 rounded border-l-4 border-[#CC2946]">
-                <h3 className="font-bold text-[#102B4E] mb-2">{item.title}</h3>
+              <div key={item.title} className="bg-white p-6 rounded border-l-4 border-[#D9B32B]">
+                <h3 className="font-bold text-[#0B3236] mb-2">{item.title}</h3>
                 <p className="text-gray-700">{item.text}</p>
               </div>
             ))}
@@ -107,7 +107,7 @@ export default function CommercialPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#102B4E] mb-12 font-cinzel">Frequently Asked Questions</h2>
+          <h2 className="text-4xl font-bold text-[#0B3236] mb-12 font-cinzel">Frequently Asked Questions</h2>
           <div className="space-y-6">
             {[
               { q: "Do you work outside business hours?", a: "Yes. We offer evening and weekend cleaning to minimize disruption. Access and scheduling are discussed during your site survey." },
@@ -116,7 +116,7 @@ export default function CommercialPage() {
               { q: "How flexible is the scheduling?", a: "Very flexible. We adapt to your business hours, seasonal needs, and budget. Changes can be made with reasonable notice." },
             ].map((item, idx) => (
               <div key={idx} className="border-l-4 border-brand-gold pl-6">
-                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
+                <h3 className="font-bold text-[#0B3236] mb-2">{item.q}</h3>
                 <p className="text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -129,7 +129,7 @@ export default function CommercialPage() {
           <h2 className="text-4xl font-bold mb-4 font-cinzel">Ready to Simplify Your Office Cleaning?</h2>
           <p className="text-lg text-grey-light mb-8">Every commercial space is different. We'll assess your needs, schedule, and budget during a free site survey.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact?enquiry=commercial-survey" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Book Your Site Survey</a>
+            <a href="/contact?enquiry=commercial-survey" className="inline-block bg-brand-gold !text-brand-navy font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Book Your Site Survey</a>
             <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>

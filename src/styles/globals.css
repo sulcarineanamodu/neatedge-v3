@@ -50,12 +50,6 @@
     color: inherit;
   }
 
-  /* The accent is too dim on dark blue, so dark sections use the light shade */
-  .bg-brand-navy .text-brand-gold,
-  footer .text-brand-gold {
-    color: #b9cbe4;
-  }
-
   /* Focus indicators for accessibility */
   @media (prefers-reduced-motion: no-preference) {
     *:focus-visible {
@@ -207,4 +201,14 @@
   .safe-right {
     padding-right: max(var(--safe-area-inset-right), 0);
   }
+}
+
+/* Amber is hard to read on white, so accent text is teal there and amber on dark sections.
+   Kept outside the layers so it wins over the utility class. */
+.text-brand-gold {
+  color: #14666D;
+}
+.bg-brand-navy .text-brand-gold,
+footer .text-brand-gold {
+  color: #D9B32B;
 }
