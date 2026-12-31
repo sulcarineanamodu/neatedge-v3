@@ -138,7 +138,7 @@ export const Footer: React.FC = () => {
                   07414 451722
                 </a>
               </p>
-              <p>London, UK</p>
+              <p>West London, UK</p>
             </div>
           </div>
         </div>
@@ -149,7 +149,7 @@ export const Footer: React.FC = () => {
         {/* Bottom footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-md">
           <p className="text-body-sm text-grey-light">
-            &copy; 2026 Neatedge Cleaning. All rights reserved.
+            &copy; 2026 Neatedge Cleaning Ltd. Company No. 16055197.
           </p>
           <div className="flex gap-lg">
             <a

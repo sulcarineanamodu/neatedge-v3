@@ -2,6 +2,22 @@
 
 import React, { useState } from 'react';
 
+const SERVICE_LINKS = [
+  { href: '/residential', label: 'Home cleaning' },
+  { href: '/services/deep-cleaning', label: 'Deep cleaning' },
+  { href: '/services/end-of-tenancy-cleaning', label: 'End-of-tenancy cleaning' },
+  { href: '/services/carpet-cleaning', label: 'Carpet cleaning' },
+  { href: '/services/office-cleaning', label: 'Office cleaning' },
+  { href: '/commercial', label: 'Commercial cleaning' },
+];
+
+const PAGE_LINKS = [
+  { href: '/property-professionals', label: 'Property professionals' },
+  { href: '/areas', label: 'Areas' },
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
+];
+
 /**
  * Header Component
  * Sticky navigation bar with mobile menu
@@ -24,190 +40,73 @@ export const Header: React.FC<{ logoSrc?: string }> = ({ logoSrc }) => {
     }
   };
 
+  const link =
+    'rounded px-2 py-2 font-semibold text-brand-navy hover:underline underline-offset-8 decoration-brand-gold decoration-2';
+
   return (
-    <header className="sticky top-0 z-50 bg-white text-brand-navy shadow-md">
-      <nav className="max-w-container mx-auto px-md py-3 flex justify-between items-center">
-        {/* Logo */}
-        <div className="flex-shrink-0">
+    <header className="sticky top-0 z-50 border-b-4 border-brand-gold bg-white text-brand-navy shadow-sm">
+      <nav className="mx-auto flex max-w-container items-center justify-between gap-3 px-4 py-3">
+        <a href="/" className="leading-none">
           {logoSrc ? (
             <img src={logoSrc} alt="Neatedge Cleaning" className="h-8 w-auto" />
           ) : (
-            <a href="/" className="text-xl font-bold text-brand-gold hover:text-brand-navy transition-colors">
-              Neatedge
-            </a>
+            <>
+              <span className="block font-cinzel text-2xl font-bold text-brand-navy">Neatedge</span>
+              <span className="block text-xs font-semibold text-brand-navy">Cleaning Ltd</span>
+            </>
           )}
+        </a>
+
+        <div className="hidden items-center gap-2 lg:flex">
+          <div className="group relative">
+            <a href="/services" className={`${link} inline-block`}>Services</a>
+            <ul className="invisible absolute left-0 top-full w-64 rounded-b-xl border-t-4 border-brand-navy bg-white py-2 shadow-xl group-focus-within:visible group-hover:visible">
+              {SERVICE_LINKS.map((s) => (
+                <li key={s.href}>
+                  <a href={s.href} className="block px-4 py-2 font-semibold hover:bg-grey-light">{s.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          {PAGE_LINKS.map((l) => (
+            <a key={l.href} href={l.href} className={link}>{l.label}</a>
+          ))}
         </div>
 
-        {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-sm flex-1 justify-center flex-nowrap">
-          <a
-            href="/"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Home
-          </a>
-          <a
-            href="/residential"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Residential
-          </a>
-          <a
-            href="/commercial"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Commercial
-          </a>
-          <a
-            href="/property-professionals"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Property Professionals
-          </a>
-          <a
-            href="/services"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Services
-          </a>
-          <a
-            href="/areas"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Areas
-          </a>
-          <a
-            href="/about"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            About
-          </a>
-          <a
-            href="/contact"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            Contact
+        <div className="hidden items-center gap-4 whitespace-nowrap lg:flex">
+          <a href="tel:07414451722" className={link}>07414 451722</a>
+          <a href="/contact?enquiry=estimate" className="rounded bg-brand-gold px-5 py-3 font-semibold text-brand-navy hover:bg-yellow-400">
+            Get a free quote
           </a>
         </div>
 
-        {/* CTA and Phone */}
-        <div className="hidden lg:flex items-center gap-md flex-shrink-0 whitespace-nowrap">
-          <a
-            href="tel:07414451722"
-            className="text-body font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2 py-1"
-          >
-            07414 451722
+        <div className="flex items-center gap-2 lg:hidden">
+          <a href="tel:07414451722" className="rounded bg-brand-gold px-4 py-2 font-semibold text-brand-navy" aria-label="Call 07414 451722">
+            Call
           </a>
-          <a
-            href="/contact?enquiry=estimate"
-            className="px-5 py-2 bg-brand-gold text-brand-navy font-semibold rounded-base hover:bg-yellow-400 transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+          <button
+            onClick={toggleMenu}
+            onKeyDown={handleKeyDown}
+            className="rounded border-2 border-brand-navy px-3 py-2 font-semibold text-brand-navy"
+            aria-label="Toggle navigation menu"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
           >
-            Get an Estimate
-          </a>
+            {isMenuOpen ? 'Close' : 'Menu'}
+          </button>
         </div>
-
-        {/* Mobile Menu Button */}
-        <button
-          onClick={toggleMenu}
-          onKeyDown={handleKeyDown}
-          className="lg:hidden p-2 rounded-base text-brand-navy hover:bg-gray-100 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"
-          aria-label="Toggle navigation menu"
-          aria-expanded={isMenuOpen}
-          aria-controls="mobile-menu"
-        >
-          <svg
-            className={`w-6 h-6 transition-transform duration-150 ${isMenuOpen ? 'rotate-90' : ''}`}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
-        </button>
       </nav>
 
-      {/* Mobile Navigation Menu */}
       {isMenuOpen && (
-        <div
-          id="mobile-menu"
-          className="lg:hidden bg-gray-50 border-t border-brand-gold"
-        >
-          <div className="px-md py-4 space-y-2">
-            <a
-              href="/"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Home
+        <div id="mobile-menu" className="max-h-[75vh] overflow-y-auto border-t border-grey-300 bg-white px-4 py-3 lg:hidden">
+          {[...SERVICE_LINKS, ...PAGE_LINKS].map((l) => (
+            <a key={l.href} href={l.href} onClick={closeMenu} className="block border-b border-grey-200 py-3 font-semibold text-brand-navy">
+              {l.label}
             </a>
-            <a
-              href="/residential"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Residential
-            </a>
-            <a
-              href="/commercial"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Commercial
-            </a>
-            <a
-              href="/property-professionals"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Property Professionals
-            </a>
-            <a
-              href="/services"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Services
-            </a>
-            <a
-              href="/areas"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Areas
-            </a>
-            <a
-              href="/about"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              About
-            </a>
-            <a
-              href="/contact"
-              onClick={closeMenu}
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              Contact
-            </a>
-            <a
-              href="tel:07414451722"
-              className="block py-2 text-base font-medium text-brand-navy hover:text-brand-gold transition-colors duration-standard focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded px-2"
-            >
-              07414 451722
-            </a>
-            <a
-              href="/contact?enquiry=estimate"
-              className="block w-full mt-4 px-5 py-2 bg-brand-gold text-brand-navy font-semibold rounded-base hover:bg-yellow-400 transition-colors duration-standard text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"
-            >
-              Get an Estimate
-            </a>
-          </div>
+          ))}
+          <a href="/contact?enquiry=estimate" onClick={closeMenu} className="mt-3 block rounded bg-brand-gold py-3 text-center font-semibold text-brand-navy">
+            Get a free quote
+          </a>
         </div>
       )}
     </header>
