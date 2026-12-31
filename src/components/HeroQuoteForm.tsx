@@ -139,7 +139,7 @@ export default function HeroQuoteForm() {
         <button
           type="submit"
           disabled={status === 'sending'}
-          className="w-full rounded bg-brand-navy py-4 font-semibold text-white hover:bg-brand-midnight focus-visible:ring-2 focus-visible:ring-brand-gold disabled:opacity-60"
+          className="w-full rounded bg-brand-main py-4 font-semibold text-white hover:bg-brand-navy focus-visible:ring-2 focus-visible:ring-brand-gold disabled:opacity-60"
         >
           {status === 'sending' ? 'Sending…' : 'Request my quote'}
         </button>

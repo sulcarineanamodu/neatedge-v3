@@ -44,7 +44,7 @@ export const OFFICE_SUCCESS_MESSAGE =
   "Thanks. We've received your office cleaning enquiry. We'll review your postcode, preferred schedule and requirements, then get in touch about your quote.";
 
 const inputClass =
-  'w-full px-4 py-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#001F3F] focus:border-[#001F3F] text-base';
+  'w-full px-4 py-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#102B4E] focus:border-[#102B4E] text-base';
 
 export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryType }) {
   const [values, setValues] = useState<Values>({
@@ -166,11 +166,11 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
         className="bg-white p-6 sm:p-8 rounded shadow border-l-4 border-green-600 focus:outline-none"
         data-testid="office-quote-success"
       >
-        <h3 className="text-2xl font-bold text-[#001F3F] mb-3">Enquiry received</h3>
+        <h3 className="text-2xl font-bold text-[#102B4E] mb-3">Enquiry received</h3>
         <p className="text-gray-700">{OFFICE_SUCCESS_MESSAGE}</p>
         <p className="text-gray-700 mt-4">
           Need to talk sooner? Call{' '}
-          <a href="tel:07414451722" className="font-semibold text-[#001F3F] underline">
+          <a href="tel:07414451722" className="font-semibold text-[#102B4E] underline">
             07414 451722
           </a>
           .
@@ -248,7 +248,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
 
       <div className="grid md:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="office-name" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-name" className="block text-sm font-medium text-[#102B4E] mb-1">
             Contact name <span aria-hidden="true">*</span>
           </label>
           <input
@@ -267,7 +267,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('name')}
         </div>
         <div>
-          <label htmlFor="office-email" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-email" className="block text-sm font-medium text-[#102B4E] mb-1">
             Email <span aria-hidden="true">*</span>
           </label>
           <input
@@ -287,7 +287,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('email')}
         </div>
         <div>
-          <label htmlFor="office-telephone" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-telephone" className="block text-sm font-medium text-[#102B4E] mb-1">
             Phone <span className="font-normal text-gray-600">(optional)</span>
           </label>
           <input
@@ -305,7 +305,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('telephone')}
         </div>
         <div>
-          <label htmlFor="office-companyName" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-companyName" className="block text-sm font-medium text-[#102B4E] mb-1">
             Company name <span className="font-normal text-gray-600">(optional)</span>
           </label>
           <input
@@ -322,7 +322,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('companyName')}
         </div>
         <div>
-          <label htmlFor="office-postcode" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-postcode" className="block text-sm font-medium text-[#102B4E] mb-1">
             Office postcode <span aria-hidden="true">*</span>
           </label>
           <input
@@ -345,7 +345,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('postcode')}
         </div>
         <div>
-          <label htmlFor="office-frequency" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-frequency" className="block text-sm font-medium text-[#102B4E] mb-1">
             Cleaning frequency <span aria-hidden="true">*</span>
           </label>
           <select
@@ -369,7 +369,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('frequency')}
         </div>
         <div>
-          <label htmlFor="office-officeSize" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-officeSize" className="block text-sm font-medium text-[#102B4E] mb-1">
             Approximate office size <span className="font-normal text-gray-600">(optional)</span>
           </label>
           <select
@@ -391,7 +391,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
           {fieldError('officeSize')}
         </div>
         <div>
-          <label htmlFor="office-cleaningWindow" className="block text-sm font-medium text-[#001F3F] mb-1">
+          <label htmlFor="office-cleaningWindow" className="block text-sm font-medium text-[#102B4E] mb-1">
             Preferred cleaning window <span className="font-normal text-gray-600">(optional)</span>
           </label>
           <select
@@ -415,7 +415,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
       </div>
 
       <div>
-        <label htmlFor="office-message" className="block text-sm font-medium text-[#001F3F] mb-1">
+        <label htmlFor="office-message" className="block text-sm font-medium text-[#102B4E] mb-1">
           Anything else we should know? <span className="font-normal text-gray-600">(optional)</span>
         </label>
         <p id="office-message-hint" className="mb-1 text-xs text-gray-600">
@@ -479,7 +479,7 @@ export default function OfficeQuoteForm({ enquiry }: { enquiry: OfficeEnquiryTyp
         type="submit"
         disabled={status === 'submitting'}
         aria-disabled={status === 'submitting'}
-        className="w-full bg-brand-gold text-brand-navy font-semibold py-3 rounded hover:bg-yellow-400 transition-colors disabled:opacity-60 disabled:cursor-wait focus:outline-none focus:ring-2 focus:ring-[#001F3F] focus:ring-offset-2"
+        className="w-full bg-brand-gold text-white font-semibold py-3 rounded hover:brightness-90 transition-colors disabled:opacity-60 disabled:cursor-wait focus:outline-none focus:ring-2 focus:ring-[#102B4E] focus:ring-offset-2"
       >
         {status === 'submitting' ? 'Sending…' : 'Request My Quote'}
       </button>

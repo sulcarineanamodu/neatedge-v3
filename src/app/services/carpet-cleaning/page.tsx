@@ -24,8 +24,8 @@ export default function CarpetCleaningPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Professional Carpet Cleaning, Delivered Properly</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Whether it's a single room or whole home, we restore your carpets to their best.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Book Your Carpet Clean</a>
-              <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
+              <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Book Your Carpet Clean</a>
+              <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
@@ -40,7 +40,7 @@ export default function CarpetCleaningPage() {
             { badge: '✓', label: 'Stain & Odour Removal' },
           ].map((item, idx) => (
             <div key={idx}>
-              <div className="text-4xl font-bold text-[#001F3F] mb-2">{item.badge}</div>
+              <div className="text-4xl font-bold text-[#102B4E] mb-2">{item.badge}</div>
               <p className="font-medium text-gray-700">{item.label}</p>
             </div>
           ))}
@@ -49,7 +49,7 @@ export default function CarpetCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Our Carpet Cleaning Approach</h2>
+          <h2 className="text-4xl font-bold text-[#102B4E] mb-8 font-cinzel">Our Carpet Cleaning Approach</h2>
           <div className="max-w-3xl mx-auto text-gray-700">
             <p className="mb-4">Send photos and tell us about your carpets so we can explain what we can do and give you a quote.</p>
           </div>
@@ -58,7 +58,7 @@ export default function CarpetCleaningPage() {
 
       <section className="bg-gray-100 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">When You Need Carpet Cleaning</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">When You Need Carpet Cleaning</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: 'Regular Maintenance', desc: 'Quarterly or semi-annual maintenance keeps carpets fresh and extends life.' },
@@ -66,7 +66,7 @@ export default function CarpetCleaningPage() {
               { title: 'Post-Event Deep Clean', desc: 'After construction or major work, or pre-sale refresh for optimal results.' },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded shadow hover:shadow-lg transition-shadow">
-                <h3 className="font-bold text-[#001F3F] mb-2 text-lg">{item.title}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{item.title}</h3>
                 <p className="text-gray-700 text-sm">{item.desc}</p>
               </div>
             ))}
@@ -76,7 +76,7 @@ export default function CarpetCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Our Professional Carpet Cleaning Process</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Our Professional Carpet Cleaning Process</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[
               { step: 1, title: 'Assessment', desc: 'We inspect your carpet to identify stains, odours, and requirements.' },
@@ -86,7 +86,7 @@ export default function CarpetCleaningPage() {
             ].map((item) => (
               <div key={item.step} className="text-center">
                 <div className="w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">{item.step}</div>
-                <h3 className="font-bold text-[#001F3F] mb-2">{item.title}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2">{item.title}</h3>
                 <p className="text-sm text-gray-700">{item.desc}</p>
               </div>
             ))}
@@ -96,7 +96,7 @@ export default function CarpetCleaningPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Why Professional Cleaning Matters</h2>
+          <h2 className="text-4xl font-bold text-[#102B4E] mb-8 font-cinzel">Why Professional Cleaning Matters</h2>
           <div className="space-y-4 text-gray-700">
             <p>Carpet is an investment. Vacuuming alone removes surface dust, but embedded dirt, allergens, and bacteria need a deeper clean.</p>
             <p>Regular professional cleaning extends carpet life by years. Tell us about children or pets when you book.</p>
@@ -106,7 +106,7 @@ export default function CarpetCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Frequently Asked Questions</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Frequently Asked Questions</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { q: 'How often should carpets be professionally cleaned?', a: 'At least once a year for normal homes. High-traffic or pet areas may benefit from twice yearly.' },
@@ -117,7 +117,7 @@ export default function CarpetCleaningPage() {
               { q: 'Do you offer one-off cleans or subscriptions?', a: 'Both. One-off professional cleans or recurring maintenance plans.' },
             ].map((item, idx) => (
               <div key={idx} className="bg-gray-100 p-6 rounded border-l-4 border-brand-gold">
-                <h3 className="font-bold text-[#001F3F] mb-2">{item.q}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
                 <p className="text-sm text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -130,8 +130,8 @@ export default function CarpetCleaningPage() {
           <h2 className="text-4xl font-bold mb-4 font-cinzel">Ready to Restore Your Carpets?</h2>
           <p className="text-lg mb-8 text-grey-light">Professional cleaning from people who genuinely care about your satisfaction.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Book Your Carpet Clean</a>
-            <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
+            <a href="/contact?enquiry=carpet-cleaning-quote" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Book Your Carpet Clean</a>
+            <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>
       </section>

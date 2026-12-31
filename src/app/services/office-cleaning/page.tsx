@@ -65,8 +65,8 @@ export default function OfficeCleaningPage() {
               Keep your office clean with a regular schedule built around your premises, team and working hours. Neatedge Cleaning serves offices in Hayes, West Drayton, Uxbridge and around Heathrow. Share your postcode, preferred frequency and cleaning window, and we’ll confirm availability and discuss your quote.
             </p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=office-cleaning-quote" className="inline-block text-center bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Request an Office Cleaning Quote</a>
-              <a href="/contact?enquiry=office-cleaning-survey" className="inline-block text-center border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Book a Free Site Survey</a>
+              <a href="/contact?enquiry=office-cleaning-quote" className="inline-block text-center bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Request an Office Cleaning Quote</a>
+              <a href="/contact?enquiry=office-cleaning-survey" className="inline-block text-center border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Book a Free Site Survey</a>
             </div>
             <p className="mt-md text-sm text-grey-light">
               Prefer to talk? Call <a href="tel:07414451722" className="underline font-semibold text-white">07414 451722</a>
@@ -78,15 +78,15 @@ export default function OfficeCleaningPage() {
       <section className="bg-gray-100 py-8 px-4">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-around gap-6">
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">Insured</p>
+            <p className="text-3xl font-bold text-[#102B4E]">Insured</p>
             <p className="text-gray-700">Public Liability Cover</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">Early, late or weekend</p>
+            <p className="text-3xl font-bold text-[#102B4E]">Early, late or weekend</p>
             <p className="text-gray-700">Cleaning windows</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">Discreet</p>
+            <p className="text-3xl font-bold text-[#102B4E]">Discreet</p>
             <p className="text-gray-700">Professional Service</p>
           </div>
         </div>
@@ -94,12 +94,12 @@ export default function OfficeCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-4">What’s Included in a Regular Office Clean</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-4">What’s Included in a Regular Office Clean</h2>
           <p className="text-gray-700 mb-10 max-w-3xl">Every office is different, so we agree the exact scope with you when we quote. A regular clean typically covers:</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {included.map((item) => (
               <div key={item.title} className="bg-white p-6 rounded border border-gray-200">
-                <h3 className="font-bold text-[#001F3F] mb-2 text-lg">{item.title}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2 text-lg">{item.title}</h3>
                 <p className="text-gray-700 text-sm">{item.desc}</p>
               </div>
             ))}
@@ -110,7 +110,7 @@ export default function OfficeCleaningPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-4">Cleaning Frequencies and Windows</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-4">Cleaning Frequencies and Windows</h2>
           <p className="text-gray-700 mb-10 max-w-3xl">Choose a schedule that suits how your office is used. We can clean early in the morning before staff arrive, in the evening after you close, at weekends or during working hours. We confirm access and your preferred times during quoting.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {frequencies.map((f) => (
@@ -125,20 +125,20 @@ export default function OfficeCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-4">Office Cleaning Across Heathrow, Hayes, West Drayton and Uxbridge</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-4">Office Cleaning Across Heathrow, Hayes, West Drayton and Uxbridge</h2>
           <p className="text-gray-700 mb-4">We clean offices in <strong>Hayes</strong>, <strong>West Drayton</strong> and <strong>Uxbridge</strong>, and in the business areas around <strong>Heathrow</strong>. Whether you’re in a business park, a high-street office or a small suite, the same team approach and regular schedule applies.</p>
-          <p className="text-gray-700">Coverage is confirmed by postcode. Include your office postcode when you enquire and we’ll let you know whether we cover your premises. For broader commercial premises or multi-site cleaning, see our <a href="/commercial" className="text-[#001F3F] font-semibold underline">commercial cleaning</a> page, or view all our <a href="/areas" className="text-[#001F3F] font-semibold underline">service areas</a>.</p>
+          <p className="text-gray-700">Coverage is confirmed by postcode. Include your office postcode when you enquire and we’ll let you know whether we cover your premises. For broader commercial premises or multi-site cleaning, see our <a href="/commercial" className="text-[#102B4E] font-semibold underline">commercial cleaning</a> page, or view all our <a href="/areas" className="text-[#102B4E] font-semibold underline">service areas</a>.</p>
         </div>
       </section>
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-10">What Happens After You Request a Quote</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-10">What Happens After You Request a Quote</h2>
           <ol className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {steps.map((s, i) => (
               <li key={s.title} className="bg-white p-6 rounded border border-gray-200">
                 <div className="w-10 h-10 bg-brand-navy text-white rounded-full flex items-center justify-center font-bold mb-3" aria-hidden="true">{i + 1}</div>
-                <h3 className="font-bold text-[#001F3F] mb-2">{s.title}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2">{s.title}</h3>
                 <p className="text-gray-700 text-sm">{s.desc}</p>
               </li>
             ))}
@@ -148,12 +148,12 @@ export default function OfficeCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-4">What Affects Your Quote</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-4">What Affects Your Quote</h2>
           <p className="text-gray-700 mb-8">Every office quote is based on your premises and schedule. The main factors are:</p>
           <div className="grid sm:grid-cols-2 gap-6">
             {quoteFactors.map((f) => (
-              <div key={f.title} className="border-l-4 border-[#D4A574] pl-5">
-                <h3 className="font-bold text-[#001F3F] mb-1">{f.title}</h3>
+              <div key={f.title} className="border-l-4 border-[#CC2946] pl-5">
+                <h3 className="font-bold text-[#102B4E] mb-1">{f.title}</h3>
                 <p className="text-gray-700 text-sm">{f.desc}</p>
               </div>
             ))}
@@ -163,7 +163,7 @@ export default function OfficeCleaningPage() {
 
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-10">Why Choose Neatedge for Office Cleaning</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-10">Why Choose Neatedge for Office Cleaning</h2>
           <div className="space-y-6">
             {[
               { title: 'Minimal Disruption', text: 'We work around your schedule, so your team stays focused.' },
@@ -173,9 +173,9 @@ export default function OfficeCleaningPage() {
               { title: 'Professional Products', text: 'Cleaning products suited to office surfaces.' },
             ].map((item) => (
               <div key={item.title} className="flex gap-4">
-                <div className="w-12 h-12 bg-[#D4A574] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0" aria-hidden="true">✓</div>
+                <div className="w-12 h-12 bg-[#CC2946] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0" aria-hidden="true">✓</div>
                 <div>
-                  <h3 className="font-bold text-[#001F3F] mb-1">{item.title}</h3>
+                  <h3 className="font-bold text-[#102B4E] mb-1">{item.title}</h3>
                   <p className="text-gray-700">{item.text}</p>
                 </div>
               </div>
@@ -186,11 +186,11 @@ export default function OfficeCleaningPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#001F3F] mb-10">Office Cleaning Questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#102B4E] mb-10">Office Cleaning Questions</h2>
           <div className="space-y-6">
             {faqs.map((item) => (
-              <div key={item.q} className="border-l-4 border-[#D4A574] pl-6">
-                <h3 className="font-bold text-[#001F3F] mb-2">{item.q}</h3>
+              <div key={item.q} className="border-l-4 border-[#CC2946] pl-6">
+                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
                 <p className="text-gray-700">{item.a}</p>
               </div>
             ))}
@@ -203,8 +203,8 @@ export default function OfficeCleaningPage() {
           <h2 className="text-3xl sm:text-4xl font-bold mb-4 font-cinzel">Get a Quote for Regular Office Cleaning</h2>
           <p className="text-lg mb-8 text-grey-light">Share your postcode, preferred frequency and cleaning window. We’ll confirm availability and discuss your quote.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact?enquiry=office-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Request an Office Cleaning Quote</a>
-            <a href="/contact?enquiry=office-cleaning-survey" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Book a Free Site Survey</a>
+            <a href="/contact?enquiry=office-cleaning-quote" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Request an Office Cleaning Quote</a>
+            <a href="/contact?enquiry=office-cleaning-survey" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Book a Free Site Survey</a>
           </div>
           <p className="mt-6 text-grey-light">Or call <a href="tel:07414451722" className="underline font-semibold text-white">07414 451722</a></p>
         </div>

@@ -11,9 +11,11 @@ const config: Config = {
       colors: {
         // Brand colours — verified from Neatedge logo
         brand: {
-          navy: '#001F3F',
-          gold: '#D4A574',
-          midnight: '#0A3A6A',
+          navy: '#102B4E',
+          main: '#2970CC',
+          light: '#8EA9CC',
+          gold: '#CC2946',
+          midnight: '#2970CC',
           teal: '#00A8A8',
         },
         // Greys

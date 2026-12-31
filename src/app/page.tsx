@@ -51,7 +51,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-brand-gold/10 px-4 py-14 sm:px-6">
+      <section className="bg-brand-light/20 px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-container">
           <h2 className={`${h2} text-brand-navy`}>Cleaning for your home</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -72,7 +72,7 @@ export default function Home() {
 
       <DeepCleanPrices />
 
-      <section className="bg-brand-navy px-4 py-14 text-white sm:px-6">
+      <section className="bg-brand-main px-4 py-14 text-white sm:px-6">
         <div className="mx-auto grid max-w-container items-center gap-8 md:grid-cols-2">
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
             <Image src={`${IMG}/commercial.webp`} alt="A tidy office with wood-panelled walls and desks" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
@@ -128,7 +128,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-brand-gold px-4 py-12 text-center sm:px-6">
+      <section className="bg-brand-light/40 px-4 py-12 text-center sm:px-6">
         <h2 className={`${h2} text-brand-navy`}>Want a price for your clean?</h2>
         <p className="mt-2 text-brand-navy">
           We cover West Drayton, Uxbridge, Hayes, Hillingdon and Heathrow.{' '}

@@ -24,8 +24,8 @@ export default function AreasPage() {
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>We Serve West London & Surrounding Areas</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Based locally, familiar with your community. Reliable service you can count on.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
-              <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Get a Cleaning Estimate</a>
-              <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
+              <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-white font-semibold px-6 py-3 rounded hover:brightness-90 transition-colors">Get a Cleaning Estimate</a>
+              <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
             </div>
           </div>
         </div>
@@ -33,9 +33,9 @@ export default function AreasPage() {
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-4 font-cinzel">Primary Coverage Areas</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-4 font-cinzel">Primary Coverage Areas</h2>
           <p className="text-center text-gray-700 mb-4">We're based in West London and serve the following areas as our primary coverage zone. If you're outside these areas, reach out — we may still be able to help.</p>
-          <p className="text-center text-gray-700 mb-12">Need regular cleaning for your workplace? See <a href="/services/office-cleaning" className="text-[#001F3F] font-semibold underline">recurring office cleaning in Heathrow, Hayes, West Drayton and Uxbridge</a>.</p>
+          <p className="text-center text-gray-700 mb-12">Need regular cleaning for your workplace? See <a href="/services/office-cleaning" className="text-[#102B4E] font-semibold underline">recurring office cleaning in Heathrow, Hayes, West Drayton and Uxbridge</a>.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { name: 'Uxbridge', desc: 'Full range of home and business cleaning services.' },
@@ -44,9 +44,9 @@ export default function AreasPage() {
               { name: 'Hillingdon', desc: 'Local expertise, consistent service quality.' },
             ].map((area) => (
               <div key={area.name} className="bg-white p-6 rounded shadow hover:shadow-lg transition-shadow">
-                <h3 className="text-2xl font-bold text-[#001F3F] mb-2">{area.name}</h3>
+                <h3 className="text-2xl font-bold text-[#102B4E] mb-2">{area.name}</h3>
                 <p className="text-gray-700 mb-4 text-sm">{area.desc}</p>
-                <a href="/contact?enquiry=estimate" className="inline-block bg-[#D4A574] text-[#001F3F] font-semibold px-4 py-2 rounded text-sm hover:bg-yellow-500">Get a Quote</a>
+                <a href="/contact?enquiry=estimate" className="inline-block bg-[#CC2946] !text-white font-semibold px-4 py-2 rounded text-sm hover:bg-yellow-500">Get a Quote</a>
               </div>
             ))}
           </div>
@@ -55,14 +55,14 @@ export default function AreasPage() {
 
       <section className="bg-gray-100 py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-4 font-cinzel">Surrounding Areas</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-4 font-cinzel">Surrounding Areas</h2>
           <p className="text-center text-gray-700 text-lg">We also serve: Ruislip, Ickenham, Yiewsley, Cowley, Iver, Slough (parts), and other West London suburbs. Contact us to confirm coverage for your postcode.</p>
         </div>
       </section>
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Why Local Service Matters</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Why Local Service Matters</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[
               { title: 'We know the area', desc: 'Understand local needs and community' },
@@ -71,7 +71,7 @@ export default function AreasPage() {
               { title: 'You can actually call us', desc: 'Real people, actual accountability' },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded shadow hover:shadow-lg transition-shadow text-center">
-                <h3 className="font-bold text-[#001F3F] mb-2">{item.title}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2">{item.title}</h3>
                 <p className="text-sm text-gray-700">{item.desc}</p>
               </div>
             ))}
@@ -81,14 +81,14 @@ export default function AreasPage() {
 
       <section className="bg-gray-100 py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-[#001F3F] mb-4 font-cinzel">Service Coverage</h2>
+          <h2 className="text-4xl font-bold text-[#102B4E] mb-4 font-cinzel">Service Coverage</h2>
           <p className="text-lg text-gray-700">From M25 to central Uxbridge, South to West Drayton, East to Ruislip — we're here.</p>
         </div>
       </section>
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Questions About Service Areas</h2>
+          <h2 className="text-4xl font-bold text-center text-[#102B4E] mb-12 font-cinzel">Questions About Service Areas</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { q: 'Do you serve my postcode?', a: 'If you\'re in Uxbridge, West Drayton, Hayes, Hillingdon, or surrounding areas, we almost certainly do. Contact us with your postcode to confirm.' },
@@ -97,7 +97,7 @@ export default function AreasPage() {
               { q: 'How quickly can you schedule in my area?', a: 'Availability changes week to week. Call with your date and we will confirm.' },
             ].map((item, idx) => (
               <div key={idx} className="bg-gray-100 p-6 rounded border-l-4 border-brand-gold">
-                <h3 className="font-bold text-[#001F3F] mb-2">{item.q}</h3>
+                <h3 className="font-bold text-[#102B4E] mb-2">{item.q}</h3>
                 <p className="text-gray-700 text-sm">{item.a}</p>
               </div>
             ))}
@@ -110,8 +110,8 @@ export default function AreasPage() {
           <h2 className="text-4xl font-bold mb-4 font-cinzel">Not Sure If We Cover Your Area?</h2>
           <p className="text-lg mb-8 text-grey-light">Get in touch. We'll confirm coverage and discuss how we can help with your cleaning needs.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-brand-navy font-semibold px-8 py-3 rounded hover:bg-yellow-400 transition-colors">Contact Us</a>
-            <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-8 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
+            <a href="/contact?enquiry=estimate" className="inline-block bg-brand-gold text-white font-semibold px-8 py-3 rounded hover:brightness-90 transition-colors">Contact Us</a>
+            <a href="tel:07414451722" className="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded hover:bg-white hover:text-brand-navy transition-colors">Call 07414 451722</a>
           </div>
         </div>
       </section>
