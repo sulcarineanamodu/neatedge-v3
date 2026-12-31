@@ -28,7 +28,7 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
   '/': DEFAULT_METADATA,
   '/about': {
     title: 'About Neatedge Cleaning | Professional Cleaning in West London',
-    description: 'Founded on reliability, accountability, and respect. Learn about the Neatedge Cleaning team, our values, and why we\'re trusted by West London homes and businesses.',
+    description: 'Founded on reliability, accountability, and respect. Learn about the Neatedge Cleaning team, our values, and how we serve West London homes and businesses.',
     canonical: 'https://www.neatedgecleaning.com/about',
   },
   '/privacy': {
