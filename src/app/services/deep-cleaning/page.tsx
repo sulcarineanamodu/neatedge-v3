@@ -65,7 +65,7 @@ export default function DeepCleaningPage() {
           <h2 className="text-4xl font-bold text-[#001F3F] mb-12">What Makes a Deep Clean Different</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {[
-              { title: "Steam Cleaning", desc: "Carpets, upholstery, grout lines, and tile cleaned with high-temperature steam." },
+              { title: "Grout and Tiles", desc: "Grout lines and tiles scrubbed clean in kitchens and bathrooms." },
               { title: "Inside Appliances", desc: "Ovens, microwaves, fridges, and dishwashers cleaned inside and out. Remove built-up grease and food residue." },
               { title: "Walls & Ceilings", desc: "Dust and marks wiped from walls, ceilings, light fittings, and corners. No more grey patches." },
               { title: "Behind Furniture", desc: "We move sofas, beds, and wardrobes to clean underneath and behind. Removes trapped dust and pet hair." },

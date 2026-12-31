@@ -51,7 +51,7 @@ export default function CarpetCleaningPage() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Our Carpet Cleaning Approach</h2>
           <div className="max-w-3xl mx-auto text-gray-700">
-            <p className="mb-4">We use professional-grade equipment and products. Hot water extraction method for deep cleaning.</p>
+            <p className="mb-4">Send photos and tell us about your carpets so we can explain what we can do and give you a quote.</p>
           </div>
         </div>
       </section>
@@ -81,8 +81,8 @@ export default function CarpetCleaningPage() {
             {[
               { step: 1, title: 'Assessment', desc: 'We inspect your carpet to identify stains, odours, and requirements.' },
               { step: 2, title: 'Pre-Treatment', desc: 'We apply pre-treatment solutions to loosen dirt and prepare the carpet.' },
-              { step: 3, title: 'Steam Clean', desc: 'Extraction cleaning lifts dirt from the carpet.' },
-              { step: 4, title: 'Fast Dry', desc: 'Air circulation and extraction ensure carpet dries within 2-4 hours.' },
+              { step: 3, title: 'Clean', desc: 'We clean the carpet, working on marks and high-traffic areas.' },
+              { step: 4, title: 'Drying', desc: 'We tell you how to look after the carpet while it dries.' },
             ].map((item) => (
               <div key={item.step} className="text-center">
                 <div className="w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">{item.step}</div>
@@ -98,7 +98,7 @@ export default function CarpetCleaningPage() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Why Professional Cleaning Matters</h2>
           <div className="space-y-4 text-gray-700">
-            <p>Carpet is an investment. Vacuuming alone removes surface dust, but embedded dirt, allergens, and bacteria require professional extraction.</p>
+            <p>Carpet is an investment. Vacuuming alone removes surface dust, but embedded dirt, allergens, and bacteria need a deeper clean.</p>
             <p>Regular professional cleaning extends carpet life by years. Tell us about children or pets when you book.</p>
           </div>
         </div>

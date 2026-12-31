@@ -62,8 +62,8 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
     canonical: 'https://www.neatedgecleaning.com/services',
   },
   '/services/carpet-cleaning': {
-    title: 'Professional Carpet Cleaning | Steam Extraction | Neatedge Cleaning',
-    description: 'Professional carpet cleaning with hot water extraction. Carpet cleaning in West Drayton, Uxbridge and Hayes. Send photos for a quote.',
+    title: 'Carpet Cleaning in West Drayton & Uxbridge | Neatedge Cleaning',
+    description: 'Carpet cleaning in West Drayton, Uxbridge and Hayes. Send photos for a quote.',
     canonical: 'https://www.neatedgecleaning.com/services/carpet-cleaning',
   },
   '/services/deep-cleaning': {
