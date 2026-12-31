@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import Footer from '@/components/Footer';
+import DeepCleanPrices from '@/components/DeepCleanPrices';
 
 export default function DeepCleaningPage() {
   return (
@@ -21,7 +22,7 @@ export default function DeepCleaningPage() {
 
         <div className="relative z-10 w-full px-md sm:px-lg md:px-xl">
           <div className="max-w-4xl mx-auto text-white">
-            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Deep Cleaning Service, Delivered Properly</h1>
+            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Deep Cleaning in West Drayton, Uxbridge &amp; Hayes</h1>
             <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Thorough, detailed cleaning of every corner. From baseboards to ceiling fans. Nothing missed.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=deep-cleaning-quote" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Book Your Deep Clean</a>
@@ -42,11 +43,13 @@ export default function DeepCleaningPage() {
             <p className="text-gray-700">Equipment & Techniques</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">Eco-Friendly</p>
-            <p className="text-gray-700">Safe for Families & Pets</p>
+            <p className="text-3xl font-bold text-[#001F3F]">West London</p>
+            <p className="text-gray-700">Local, Founder-Led</p>
           </div>
         </div>
       </section>
+
+      <DeepCleanPrices />
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
@@ -62,7 +65,7 @@ export default function DeepCleaningPage() {
           <h2 className="text-4xl font-bold text-[#001F3F] mb-12">What Makes a Deep Clean Different</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {[
-              { title: "Steam Cleaning", desc: "Carpets, upholstery, grout lines, and tile cleaned with high-temperature steam. Kills bacteria and allergens." },
+              { title: "Steam Cleaning", desc: "Carpets, upholstery, grout lines, and tile cleaned with high-temperature steam." },
               { title: "Inside Appliances", desc: "Ovens, microwaves, fridges, and dishwashers cleaned inside and out. Remove built-up grease and food residue." },
               { title: "Walls & Ceilings", desc: "Dust and marks wiped from walls, ceilings, light fittings, and corners. No more grey patches." },
               { title: "Behind Furniture", desc: "We move sofas, beds, and wardrobes to clean underneath and behind. Removes trapped dust and pet hair." },
@@ -86,7 +89,7 @@ export default function DeepCleaningPage() {
               { title: "After Construction or Renovation", text: "Dust settles everywhere during work. A deep clean restores your home before you move back in." },
               { title: "Before Special Events", text: "Holiday gatherings, parties, or family visits. A deep clean makes your home spotless for guests." },
               { title: "Spring Refresh", text: "Annual deep clean to start the year fresh. Remove winter dust, pollen, and accumulated grime." },
-              { title: "Allergy Season", text: "Deep steam cleaning removes allergens from carpets and furniture. Breathe easier." },
+              { title: "Dusty Rooms", text: "A detailed clean of carpets, furniture and the places dust collects." },
               { title: "Moving House", text: "Prepare your new home with a deep clean before unpacking. Start fresh in a sparkling home." },
               { title: "When Regular Cleaning Isn't Enough", text: "Every 6-12 months, homes benefit from deep cleaning to maintain hygiene and freshness." },
             ].map((item, idx) => (
@@ -102,16 +105,20 @@ export default function DeepCleaningPage() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-16 px-4">
+      <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#001F3F] mb-12">Our Deep Cleaning Guarantee</h2>
-          <div className="space-y-4 mb-8">
-            <p className="text-gray-700">✓ Every surface cleaned to professional standards</p>
-            <p className="text-gray-700">✓ Hard-to-reach areas included as standard</p>
-            <p className="text-gray-700">✓ Eco-friendly products safe for families and pets</p>
-            <p className="text-gray-700">✓ Fully insured and background-checked staff</p>
-            <p className="text-gray-700">✓ Not satisfied? We come back and make it right at no extra cost</p>
-          </div>
+          <h2 className="text-3xl font-bold text-[#001F3F] mb-8">Deep Cleaning Questions</h2>
+          {[
+            { q: 'How much does a deep clean cost?', a: 'Starting prices are £170 for a studio or 1 bed, £220 for 2 bed and £290 for 3 bed. Inside the oven is £40 extra. The final price is confirmed after we see photos.' },
+            { q: 'Which areas do you cover?', a: 'West Drayton, Uxbridge, Hayes, Hillingdon and the Heathrow corridor.' },
+            { q: 'What do you need for a quote?', a: 'Your postcode, property size, preferred date and a few photos.' },
+            { q: 'Are you insured?', a: 'Yes, we hold public liability insurance of up to £5 million.' },
+          ].map((item) => (
+            <div key={item.q} className="border-l-4 border-brand-gold pl-6 mb-6">
+              <h3 className="font-bold text-[#001F3F] mb-2">{item.q}</h3>
+              <p className="text-gray-700">{item.a}</p>
+            </div>
+          ))}
         </div>
       </section>
 

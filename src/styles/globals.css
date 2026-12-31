@@ -14,7 +14,7 @@
   }
 
   h3 {
-    @apply text-3xl lg:text-4xl font-bold text-brand-navy;
+    @apply text-xl lg:text-2xl font-bold text-brand-navy;
   }
 
   h4 {
@@ -39,6 +39,15 @@
 
   a {
     @apply text-brand-navy no-underline transition-colors duration-150 hover:text-brand-midnight;
+  }
+
+  /* Text inside dark sections follows the section colour */
+  .text-white :where(h1, h2, h3, h4, h5, h6, p) {
+    color: inherit;
+  }
+
+  footer a {
+    color: inherit;
   }
 
   /* Focus indicators for accessibility */

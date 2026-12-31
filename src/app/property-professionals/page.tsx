@@ -22,7 +22,7 @@ export default function PropertyProfessionalsPage() {
         <div className="relative z-10 w-full px-md sm:px-lg md:px-xl">
           <div className="max-w-4xl mx-auto text-white">
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Cleaning Solutions for Property Professionals</h1>
-            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Trusted by estate agents, letting agents, landlords, and property managers across West London. Quick turnaround, discretion guaranteed.</p>
+            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">For estate agents, letting agents, landlords, and property managers across West London. Quick turnaround, discretion guaranteed.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=property-partnership" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Discuss a Partnership</a>
               <a href="/contact?enquiry=property-cleaning" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Get a Quote</a>
@@ -101,7 +101,7 @@ export default function PropertyProfessionalsPage() {
               { title: "Dedicated Support", text: "Your own point of contact for consistency and faster decisions." },
               { title: "Flexible Pricing", text: "Volume discounts and tailored packages for regular bookings." },
               { title: "Priority Scheduling", text: "Your bookings get priority slots and rapid turnaround." },
-              { title: "Professional Standards", text: "All staff fully trained, insured, and able to provide documentation." },
+              { title: "Professional Standards", text: "Insured, with documentation on request." },
             ].map((benefit) => (
               <div key={benefit.title} className="flex gap-4">
                 <div className="w-12 h-12 bg-[#D4A574] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">✓</div>

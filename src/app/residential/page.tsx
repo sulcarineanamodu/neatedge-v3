@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import Footer from '@/components/Footer';
+import DeepCleanPrices from '@/components/DeepCleanPrices';
 
 export default function ResidentialPage() {
   return (
@@ -22,8 +23,8 @@ export default function ResidentialPage() {
 
         <div className="relative z-10 w-full px-md sm:px-lg md:px-xl">
           <div className="max-w-4xl mx-auto text-white">
-            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Professional Residential Cleaning, Delivered Properly</h1>
-            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Trusted by homeowners across West London. Verified by background checks. Insured for complete peace of mind.</p>
+            <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Home Cleaning in West Drayton, Uxbridge &amp; Hayes</h1>
+            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Regular and one-off cleaning for homes across West London, with public liability insurance and a founder-led service.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=residential-estimate" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Get a Cleaning Estimate</a>
               <a href="tel:07414451722" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Call 07414 451722</a>
@@ -40,8 +41,8 @@ export default function ResidentialPage() {
             <p className="text-gray-700">Public Liability Insurance</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">DBS Checked</p>
-            <p className="text-gray-700">Background Verified</p>
+            <p className="text-3xl font-bold text-[#001F3F]">Founder-Led</p>
+            <p className="text-gray-700">Direct Accountability</p>
           </div>
           <div className="text-center">
             <p className="text-3xl font-bold text-[#001F3F]">West London</p>
@@ -69,6 +70,8 @@ export default function ResidentialPage() {
           </div>
         </div>
       </section>
+
+      <DeepCleanPrices />
 
       {/* Process */}
       <section className="bg-gray-50 py-16 px-4">
@@ -109,7 +112,7 @@ export default function ResidentialPage() {
           <div className="space-y-6">
             {[
               { q: "How often should I get my home cleaned?", a: "It depends on your home and lifestyle. Weekly or bi-weekly is most common. We can help you find the right rhythm." },
-              { q: "Do you provide cleaning supplies?", a: "Yes. We bring our own eco-friendly supplies. If you prefer specific products, just let us know." },
+              { q: "Do you provide cleaning supplies?", a: "Yes. We bring our own supplies. If you prefer specific products, just let us know." },
               { q: "Can I meet my cleaner before they start?", a: "Absolutely. We arrange an introductory meeting so you can discuss preferences and build trust." },
               { q: "What if I'm not happy with a clean?", a: "We care about quality. Let us know, and we'll address any concerns and make it right." },
               { q: "How do you handle access to my home?", a: "We can use your keys, arrange a meet-time, or discuss secure access options that work for you." },

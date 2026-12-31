@@ -36,7 +36,7 @@ export default function AboutPage() {
           <h2 className="text-4xl font-bold text-[#001F3F] mb-4 font-cinzel">Our Story</h2>
           <div className="max-w-3xl mx-auto space-y-4 text-gray-700">
             <p>Founded in 2024 on the principle that cleaning should be reliable, professional, and honest. We serve West London households and businesses with respect and attention to detail.</p>
-            <p>Every team member is background-checked and trained to our standards. This isn't a franchise operation—it's founder-led, locally accountable service from people who genuinely care about delivering quality work.</p>
+            <p>This isn't a franchise operation—it's founder-led, locally accountable service from people who genuinely care about delivering quality work.</p>
             <p>Your home and business are important. We treat them like they're ours.</p>
           </div>
         </div>
@@ -65,9 +65,9 @@ export default function AboutPage() {
           <h2 className="text-4xl font-bold text-[#001F3F] mb-12 text-center font-cinzel">By The Numbers</h2>
           <div className="grid md:grid-cols-3 gap-6 text-center">
             {[
-              { badge: "500+", label: "Deposits Recovered" },
-              { badge: "1000+", label: "Properties Cleaned" },
-              { badge: "100%", label: "Satisfaction Guarantee" },
+              { badge: "5.0", label: "Google Rating (17 reviews, Dec 2026)" },
+              { badge: "£5M", label: "Public Liability Insurance" },
+              { badge: "2024", label: "Established" },
             ].map((item, idx) => (
               <div key={idx} className="bg-white p-6 rounded shadow">
                 <div className="text-4xl font-bold text-brand-gold mb-4">{item.badge}</div>
@@ -84,7 +84,6 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-3 gap-6 text-center">
             {[
               { badge: "£5M", label: "Public Liability Insurance" },
-              { badge: "✓", label: "DBS Checked Team" },
               { badge: "✓", label: "Local Service Provider" },
             ].map((item, idx) => (
               <div key={idx} className="bg-white p-6 rounded shadow">
@@ -99,11 +98,10 @@ export default function AboutPage() {
       <section className="bg-gray-50 py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-12 font-cinzel">Our Team</h2>
-          <p className="text-lg text-gray-700 mb-12">Trained professionals. All background-checked. Real people, genuine care. Available during hours that work for you.</p>
+          <p className="text-lg text-gray-700 mb-12">Real people, genuine care. Available at times that work for you.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: "✓", title: "Professional Training", desc: "Every team member trained to our standards" },
-              { icon: "✓", title: "Background Checked", desc: "DBS verified for your peace of mind" },
+              { icon: "✓", title: "Professional Training", desc: "Work done to a clear checklist" },
               { icon: "✓", title: "Flexible Scheduling", desc: "Times that work around your life" },
             ].map((item, idx) => (
               <div key={idx} className="flex flex-col items-center">

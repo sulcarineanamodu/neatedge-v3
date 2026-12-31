@@ -17,8 +17,8 @@ export const Footer: React.FC = () => {
           <div>
             <h3 className="h5 mb-md text-brand-gold">About Neatedge</h3>
             <p className="text-body-sm text-grey-light mb-md">
-              Professional cleaning and garden care services serving London and the South
-              East since 2024.
+              Professional cleaning services in West London
+              since 2024.
             </p>
           </div>
 

@@ -43,12 +43,12 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
   },
   '/commercial': {
     title: 'Commercial Office Cleaning | Flexible Scheduling | Neatedge',
-    description: 'Professional office cleaning with 24/7 flexible scheduling. Keep your workspace professional, productive, and hygienic. £5M insured.',
+    description: 'Professional office cleaning with flexible scheduling. Keep your workspace professional, productive, and hygienic. £5M insured.',
     canonical: 'https://www.neatedgecleaning.com/commercial',
   },
   '/residential': {
-    title: 'Residential Home Cleaning | Weekly, Deep Clean & Refresh | Neatedge',
-    description: 'Professional home cleaning for West London. Regular maintenance, deep cleans, and refresh cleans. DBS checked, fully insured, trusted locally.',
+    title: 'Home Cleaning in West Drayton, Uxbridge & Hayes | Neatedge',
+    description: 'Professional home cleaning for West London. Regular maintenance, deep cleans, and refresh cleans. Deep clean prices from £170. Insured and founder-led.',
     canonical: 'https://www.neatedgecleaning.com/residential',
   },
   '/property-professionals': {
@@ -63,17 +63,17 @@ export const PAGE_METADATA: Record<string, Partial<PageMetadata>> = {
   },
   '/services/carpet-cleaning': {
     title: 'Professional Carpet Cleaning | Steam Extraction | Neatedge Cleaning',
-    description: 'Professional carpet cleaning with hot water extraction. Removes dirt, stains, allergens and odours. Safe for kids and pets. 2-4 hour dry time.',
+    description: 'Professional carpet cleaning with hot water extraction. Carpet cleaning in West Drayton, Uxbridge and Hayes. Send photos for a quote.',
     canonical: 'https://www.neatedgecleaning.com/services/carpet-cleaning',
   },
   '/services/deep-cleaning': {
-    title: 'Deep Cleaning Service | Thorough Home & Office Cleaning | Neatedge',
-    description: 'Detailed, thorough cleaning of every corner. Move-in, move-out, post-renovation, or seasonal refresh. Nothing missed.',
+    title: 'Deep Cleaning West Drayton, Uxbridge & Hayes | Neatedge',
+    description: 'One-off deep cleans in West Drayton, Uxbridge and Hayes. Studio or 1 bed from £170, 2 bed from £220, 3 bed from £290.',
     canonical: 'https://www.neatedgecleaning.com/services/deep-cleaning',
   },
   '/services/end-of-tenancy-cleaning': {
-    title: 'End of Tenancy Cleaning | Landlord & Agent Approved | Neatedge',
-    description: 'Professional end-of-tenancy cleaning for property handovers. Documented with photos & checklists. £5M insured. Landlord & agent preferred.',
+    title: 'End of Tenancy Cleaning Hayes, Uxbridge & West Drayton | Neatedge',
+    description: 'Professional end-of-tenancy cleaning for property handovers. Checklist-based move-out cleans in Hayes, Uxbridge and West Drayton. Send photos for a quote.',
     canonical: 'https://www.neatedgecleaning.com/services/end-of-tenancy-cleaning',
   },
   '/services/office-cleaning': {

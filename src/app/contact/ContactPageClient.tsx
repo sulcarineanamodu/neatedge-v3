@@ -124,7 +124,7 @@ export default function ContactPageClient() {
           <h2 className="text-4xl font-bold text-center text-[#001F3F] mb-12 font-cinzel">Frequently Asked Questions</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              { q: "How quickly do you respond to inquiries?", a: "We aim to respond within 24 hours. Most enquiries get a response within 2-4 hours during business hours." },
+              { q: "How quickly do you respond to inquiries?", a: "We aim to respond within 24 hours." },
               { q: "Can I book outside business hours?", a: "You can submit an enquiry form anytime. We'll get back to you as soon as possible." },
               { q: "What information do you need upfront?", a: "Tell us about your property, cleaning type, and any specific requirements." },
               { q: "Do you offer emergency cleaning?", a: "Yes. Call us for urgent requests. We often accommodate rush jobs within 24-48 hours." },

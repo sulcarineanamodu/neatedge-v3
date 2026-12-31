@@ -167,10 +167,10 @@ export default function OfficeCleaningPage() {
           <div className="space-y-6">
             {[
               { title: 'Minimal Disruption', text: 'We work around your schedule, so your team stays focused.' },
-              { title: 'Professional Standards', text: 'Consistent quality on every visit. All staff trained and background-checked.' },
+              { title: 'Professional Standards', text: 'Consistent quality on every visit. Founder-led, with public liability insurance.' },
               { title: 'Flexible Contracts', text: 'Adjust frequency and scope as your office needs change.' },
               { title: 'Insured', text: 'Public liability insurance covers accidental damage.' },
-              { title: 'Eco-Friendly', text: 'Professional cleaning products that are safe for staff and the environment.' },
+              { title: 'Professional Products', text: 'Cleaning products suited to office surfaces.' },
             ].map((item) => (
               <div key={item.title} className="flex gap-4">
                 <div className="w-12 h-12 bg-[#D4A574] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0" aria-hidden="true">✓</div>

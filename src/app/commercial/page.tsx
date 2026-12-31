@@ -22,7 +22,7 @@ export default function CommercialPage() {
         <div className="relative z-10 w-full px-md sm:px-lg md:px-xl">
           <div className="max-w-4xl mx-auto text-white">
             <h1 className="font-cinzel font-bold mb-lg sm:mb-xl leading-tight text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>Professional Commercial Cleaning, Delivered Properly</h1>
-            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Reliable, discreet cleaning services that keep your business looking professional. 24/7 flexible scheduling for your convenience.</p>
+            <p className="font-manrope text-base sm:text-lg md:text-xl mb-md sm:mb-lg max-w-3xl text-grey-light leading-relaxed">Reliable, discreet cleaning services that keep your business looking professional. Times arranged around your business hours.</p>
             <div className="flex flex-col xs:flex-row gap-md sm:gap-lg">
               <a href="/contact?enquiry=commercial-survey" className="inline-block bg-brand-gold text-brand-navy font-semibold px-6 py-3 rounded hover:bg-yellow-400 transition-colors">Book a Free Site Survey</a>
               <a href="/contact?enquiry=commercial-quote" className="inline-block border-2 border-brand-gold text-brand-gold font-semibold px-6 py-3 rounded hover:bg-brand-gold hover:text-brand-navy transition-colors">Request a Quote</a>
@@ -38,7 +38,7 @@ export default function CommercialPage() {
             <p className="text-gray-700">Public Liability Insurance</p>
           </div>
           <div className="text-center">
-            <p className="text-3xl font-bold text-[#001F3F]">24/7</p>
+            <p className="text-3xl font-bold text-[#001F3F]">Flexible</p>
             <p className="text-gray-700">Flexible Scheduling</p>
           </div>
           <div className="text-center">
@@ -92,9 +92,9 @@ export default function CommercialPage() {
           <div className="space-y-6">
             {[
               { title: "Reliable Service", text: "Consistent, dependable cleaning on a schedule that fits your business." },
-              { title: "Professional Standards", text: "All staff are fully trained, background-checked, and professional." },
+              { title: "Professional Standards", text: "A founder-led, insured and professional service." },
               { title: "Flexible Scheduling", text: "Early morning, evening, or weekend cleaning to minimize disruption." },
-              { title: "Fully Insured", text: "£5M public liability insurance covers accidental damage or loss." },
+              { title: "Insured", text: "£5M public liability insurance covers accidental damage or loss." },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded border-l-4 border-[#D4A574]">
                 <h3 className="font-bold text-[#001F3F] mb-2">{item.title}</h3>

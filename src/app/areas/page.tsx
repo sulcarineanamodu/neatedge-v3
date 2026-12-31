@@ -38,7 +38,7 @@ export default function AreasPage() {
           <p className="text-center text-gray-700 mb-12">Need regular cleaning for your workplace? See <a href="/services/office-cleaning" className="text-[#001F3F] font-semibold underline">recurring office cleaning in Heathrow, Hayes, West Drayton and Uxbridge</a>.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { name: 'Uxbridge', desc: 'Our home base. Full range of services, same-day availability often possible.' },
+              { name: 'Uxbridge', desc: 'Full range of home and business cleaning services.' },
               { name: 'West Drayton', desc: 'Regular and one-off cleaning for homes and businesses.' },
               { name: 'Hayes', desc: 'Commercial and residential cleaning, flexible scheduling.' },
               { name: 'Hillingdon', desc: 'Local expertise, consistent service quality.' },
@@ -94,7 +94,7 @@ export default function AreasPage() {
               { q: 'Do you serve my postcode?', a: 'If you\'re in Uxbridge, West Drayton, Hayes, Hillingdon, or surrounding areas, we almost certainly do. Contact us with your postcode to confirm.' },
               { q: 'Can you serve areas outside your primary coverage?', a: 'We may be able to. Give us a call on 07414 451722 and we can discuss whether we can help.' },
               { q: 'Why does location matter for cleaning services?', a: 'Being local means faster response times, lower travel costs, and genuine accountability. We\'re invested in our community.' },
-              { q: 'How quickly can you schedule in my area?', a: 'Primary areas like Uxbridge often have same-day or next-day availability. Other areas typically within 2-3 days. Call for current availability.' },
+              { q: 'How quickly can you schedule in my area?', a: 'Availability changes week to week. Call with your date and we will confirm.' },
             ].map((item, idx) => (
               <div key={idx} className="bg-gray-100 p-6 rounded border-l-4 border-brand-gold">
                 <h3 className="font-bold text-[#001F3F] mb-2">{item.q}</h3>

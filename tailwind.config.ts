@@ -53,8 +53,10 @@ const config: Config = {
         'body-xs': ['12px', { lineHeight: '1.4', fontWeight: '400' }],
       },
       fontFamily: {
+        cinzel: ['Cinzel', 'Georgia', 'serif'],
+        manrope: ['Manrope', 'sans-serif'],
         sans: [
-          'Inter',
+          'Manrope',
           '-apple-system',
           'BlinkMacSystemFont',
           '"Segoe UI"',
@@ -72,6 +74,8 @@ const config: Config = {
         xl: '32px',
         '2xl': '48px',
         '3xl': '64px',
+        '4xl': '80px',
+        '5xl': '96px',
       },
       borderRadius: {
         sm: '4px',

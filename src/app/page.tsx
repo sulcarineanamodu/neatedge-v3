@@ -68,7 +68,7 @@ export default function Home() {
             quality={85}
           />
           {/* Premium navy gradient overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/85 via-brand-navy/70 to-brand-navy/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/85 via-brand-navy/55 to-brand-navy/10"></div>
         </div>
 
         {/* Hero content */}
@@ -125,7 +125,7 @@ export default function Home() {
                 </Button>
               </a>
               <a href="/contact?enquiry=commercial-survey" className="inline-block">
-                <Button variant="ghost" size="lg">
+                <Button variant="ghost" size="lg" className="border-white text-white hover:bg-white hover:text-brand-navy">
                   Book a Site Survey
                 </Button>
               </a>
@@ -245,9 +245,9 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <Link href="/" className="inline-block">
+                <Link href="/services/end-of-tenancy-cleaning" className="inline-block">
                   <Button variant="secondary" className="group-hover:bg-brand-gold group-hover:text-brand-navy transition-colors">
-                    Explore Service →
+                    End-of-Tenancy Cleaning →
                   </Button>
                 </Link>
               </div>
@@ -278,9 +278,9 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <Link href="/" className="inline-block">
+                <Link href="/services/deep-cleaning" className="inline-block">
                   <Button variant="secondary" size="sm" className="w-full">
-                    Learn More →
+                    Deep Cleaning and Prices →
                   </Button>
                 </Link>
               </div>
@@ -351,7 +351,7 @@ export default function Home() {
               <div className="group cursor-pointer">
                 <div className="relative h-40 sm:h-56 rounded-xl overflow-hidden shadow-md mb-md">
                   <Image
-                    src="/images/neatedge-curated/commercial.webp"
+                    src="/images/neatedge-curated/detail-finishing.webp"
                     alt="Commercial Cleaning"
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -474,7 +474,7 @@ export default function Home() {
                 Cleaning Support Built Around Property Turnarounds
               </h2>
               <p className="font-manrope text-base sm:text-lg text-grey-600 mb-lg leading-relaxed">
-                Estate agents, letting agents, landlords, and property managers rely on Neatedge for reliable, professional cleaning that keeps properties in pristine condition. We understand the turnaround timelines and deliver consistent results.
+                Estate agents, letting agents, landlords, and property managers can book Neatedge for move-out, move-in and between-tenancy cleaning. We work to your turnaround dates.
               </p>
               <ul className="space-y-md mb-3xl">
                 {[
@@ -501,6 +501,12 @@ export default function Home() {
             </motion.div>
           </div>
         </div>
+      </section>
+
+      <section className="py-2xl bg-grey-light text-center px-md">
+        <p className="font-cinzel text-2xl font-bold text-brand-navy mb-sm">5.0 stars from 17 Google reviews</p>
+        <p className="text-grey-600 mb-md">As shown on our Google Business Profile, December 2026.</p>
+        <a className="underline font-semibold text-brand-navy" href="https://www.google.com/search?q=Neatedge+Cleaning+Ltd+reviews" target="_blank" rel="noopener noreferrer">Read the reviews on Google</a>
       </section>
 
       {/* HOW IT WORKS — Smooth Timeline Reveals */}
@@ -597,9 +603,9 @@ export default function Home() {
             {[
               { title: 'Clear Communication', desc: 'Transparent quotes, responsive updates, no hidden costs' },
               { title: 'Professional Processes', desc: 'Documented procedures, consistent quality, full accountability' },
-              { title: 'Residential & Commercial', desc: 'Proven experience across residential and commercial sectors' },
-              { title: 'West London Specialists', desc: 'Deep local knowledge and established area relationships' },
-              { title: 'Fully Insured', desc: '£5M public liability insurance and professional credentials' },
+              { title: 'Residential & Commercial', desc: 'Cleaning for homes and businesses' },
+              { title: 'West London Specialists', desc: 'Based in West Drayton, serving the areas around it' },
+              { title: 'Insured', desc: 'Public liability insurance up to £5M' },
               { title: 'Founder-Led Accountability', desc: 'Personal oversight and direct quality assurance' }
             ].map((item, idx) => (
               <motion.div
@@ -665,7 +671,7 @@ export default function Home() {
               </Button>
             </a>
             <a href="tel:07414451722" className="inline-block">
-              <Button variant="ghost" size="lg">
+              <Button variant="ghost" size="lg" className="border-white text-white hover:bg-white hover:text-brand-navy">
                 Call 07414 451722
               </Button>
             </a>
@@ -683,7 +689,7 @@ export default function Home() {
               <h3 className="font-cinzel text-2xl font-bold mb-sm text-white">Neatedge</h3>
               <p className="font-manrope text-xs sm:text-sm text-grey-light/90 font-medium uppercase tracking-wider mb-md">Professional Cleaning Across West London</p>
               <p className="font-manrope text-sm text-grey-light leading-relaxed">
-                Trusted by residential, commercial clients and property professionals across West London. Professional standards, personal accountability.
+                Cleaning for homes, businesses and property professionals across West London. Professional standards, personal accountability.
               </p>
             </div>
 
@@ -750,12 +756,6 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap gap-md">
               <Link href="/privacy" className="hover:text-brand-gold transition-colors">Privacy</Link>
-              <span>•</span>
-              <Link href="/terms" className="hover:text-brand-gold transition-colors">Terms</Link>
-              <span>•</span>
-              <Link href="/cookies" className="hover:text-brand-gold transition-colors">Cookies</Link>
-              <span>•</span>
-              <Link href="/accessibility" className="hover:text-brand-gold transition-colors">Accessibility</Link>
             </div>
           </div>
         </div>

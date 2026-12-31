@@ -35,8 +35,8 @@ export default function CarpetCleaningPage() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-4 gap-6 text-center">
           {[
             { badge: '£5M', label: 'Public Liability Insured' },
-            { badge: '2-4h', label: 'Quick Dry Time' },
-            { badge: '✓', label: 'Allergen Removal' },
+            { badge: '✓', label: 'Drying Advice Given' },
+            { badge: '✓', label: 'Stain Assessment' },
             { badge: '✓', label: 'Stain & Odour Removal' },
           ].map((item, idx) => (
             <div key={idx}>
@@ -51,7 +51,7 @@ export default function CarpetCleaningPage() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Our Carpet Cleaning Approach</h2>
           <div className="max-w-3xl mx-auto text-gray-700">
-            <p className="mb-4">We use professional-grade equipment and eco-friendly products. Hot water extraction method for deep cleaning. Safe for most carpet types (we assess first). Dries quickly — you can walk on it within hours.</p>
+            <p className="mb-4">We use professional-grade equipment and products. Hot water extraction method for deep cleaning.</p>
           </div>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default function CarpetCleaningPage() {
             {[
               { step: 1, title: 'Assessment', desc: 'We inspect your carpet to identify stains, odours, and requirements.' },
               { step: 2, title: 'Pre-Treatment', desc: 'We apply pre-treatment solutions to loosen dirt and prepare the carpet.' },
-              { step: 3, title: 'Steam Clean', desc: 'High-temperature steam extraction lifts dirt and kills bacteria and allergens.' },
+              { step: 3, title: 'Steam Clean', desc: 'Extraction cleaning lifts dirt from the carpet.' },
               { step: 4, title: 'Fast Dry', desc: 'Air circulation and extraction ensure carpet dries within 2-4 hours.' },
             ].map((item) => (
               <div key={item.step} className="text-center">
@@ -99,7 +99,7 @@ export default function CarpetCleaningPage() {
           <h2 className="text-4xl font-bold text-[#001F3F] mb-8 font-cinzel">Why Professional Cleaning Matters</h2>
           <div className="space-y-4 text-gray-700">
             <p>Carpet is an investment. Vacuuming alone removes surface dust, but embedded dirt, allergens, and bacteria require professional extraction.</p>
-            <p>Regular professional cleaning extends carpet life by years. Safe for families and pets when done with eco-friendly products.</p>
+            <p>Regular professional cleaning extends carpet life by years. Tell us about children or pets when you book.</p>
           </div>
         </div>
       </section>
@@ -110,7 +110,7 @@ export default function CarpetCleaningPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { q: 'How often should carpets be professionally cleaned?', a: 'At least once a year for normal homes. High-traffic or pet areas may benefit from twice yearly.' },
-              { q: 'Is your carpet cleaning safe for kids and pets?', a: 'Yes. We use professional-grade but safe solutions. Pet and child-friendly options available.' },
+              { q: 'I have children or pets. What should I do?', a: 'Tell us when you book, and keep them off the carpet until it is dry.' },
               { q: 'Can you remove set-in stains?', a: 'Most stains can be removed. Some permanent dyes may not be fully recoverable. We assess first.' },
               { q: 'How long does it take for carpets to dry?', a: 'Typically 2-4 hours depending on carpet thickness and air circulation.' },
               { q: 'What carpet types can you clean?', a: 'Wool, synthetic, natural fibre—all carpet types. We assess your carpet first.' },

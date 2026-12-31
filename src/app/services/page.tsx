@@ -44,10 +44,10 @@ export default function ServicesPage() {
           <p className="text-gray-700 mb-12">Our most popular cleaning services, trusted by homeowners and businesses across West London.</p>
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              { title: "End of Tenancy Cleaning", desc: "Professional deep clean to pass landlord inspections and recover your deposit. 24-48 hour turnaround.", link: "/services/end-of-tenancy-cleaning" },
+              { title: "End of Tenancy Cleaning", desc: "Detailed move-out cleaning for tenants, landlords and letting agents.", link: "/services/end-of-tenancy-cleaning" },
               { title: "Deep Cleaning", desc: "Comprehensive cleaning that reaches places regular cleaning misses. Perfect for seasonal refresh or post-construction cleanup.", link: "/services/deep-cleaning" },
               { title: "Office Cleaning", desc: "Keep your workplace spotless. Flexible scheduling around business hours — early morning, evening, or weekend service.", link: "/services/office-cleaning" },
-              { title: "Carpet Cleaning", desc: "Professional steam cleaning that removes dirt, stains, allergens and odours. Carpets ready for use in 2-4 hours.", link: "/services/carpet-cleaning" },
+              { title: "Carpet Cleaning", desc: "Professional carpet cleaning for dirt and stains.", link: "/services/carpet-cleaning" },
             ].map((service) => (
               <a key={service.title} href={service.link} className="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-lg border border-blue-200 hover:shadow-lg transition-shadow">
                 <h3 className="text-2xl font-bold text-[#001F3F] mb-3">{service.title}</h3>
@@ -96,7 +96,7 @@ export default function ServicesPage() {
               { title: "Communal-Area Cleaning", desc: "Hallways, lifts, lobbies and shared spaces cleaned to professional standards." },
               { title: "Retail & Hospitality", desc: "Restaurants, hotels and venues. Flexible scheduling to minimise disruption to guests." },
               { title: "Medical & Professional", desc: "High-standard hygiene protocols for surgeries, clinics, and professional service businesses." },
-              { title: "Flexible Scheduling", desc: "24/7 availability. Early morning, evening or weekend cleaning around your business hours." },
+              { title: "Flexible Scheduling", desc: "Early morning, evening or weekend cleaning by arrangement." },
             ].map((service) => (
               <div key={service.title} className="bg-white p-6 rounded border border-gray-200 hover:shadow-lg">
                 <h3 className="font-bold text-[#001F3F] mb-2 text-lg">{service.title}</h3>
@@ -122,7 +122,7 @@ export default function ServicesPage() {
               { title: "Landlord Property Prep", desc: "Get your rental property spotless between tenants. Deep clean and damage assessment." },
               { title: "Airbnb & Serviced Accommodation", desc: "Fast turnover between guests. Weekly or daily cleaning tailored to your schedule." },
               { title: "Portfolio Management", desc: "Managing multiple properties? We offer volume discounts and priority scheduling." },
-              { title: "Professional Standards", desc: "All staff fully trained, insured and background-checked. Documentation provided." },
+              { title: "Professional Standards", desc: "Insured service with documentation on request." },
             ].map((service) => (
               <div key={service.title} className="bg-white p-6 rounded border border-gray-200 hover:shadow-lg">
                 <h3 className="font-bold text-[#001F3F] mb-2 text-lg">{service.title}</h3>
@@ -201,7 +201,7 @@ export default function ServicesPage() {
               { q: "Which service is right for me?", a: "Depends on your needs. Homeowners typically choose regular cleaning, deep cleans, or end-of-tenancy. Businesses prefer commercial contracts. Property professionals use end-of-tenancy and landlord services." },
               { q: "How do you price cleaning services?", a: "Pricing depends on property size, condition, location and scope of work. We provide free quotes. Contact us to discuss your specific needs." },
               { q: "Can you do emergency or urgent cleaning?", a: "Yes. For urgent jobs, call us directly. We often accommodate rush requests within 24-48 hours depending on availability." },
-              { q: "Are your cleaners insured?", a: "Yes. All our staff carry £5M public liability insurance. We're also background-checked and fully trained." },
+              { q: "Are your cleaners insured?", a: "Yes, we hold public liability insurance of up to £5 million." },
               { q: "Do you use eco-friendly products?", a: "We use professional-grade cleaning solutions. We can use eco-friendly products if requested — ask when you book." },
               { q: "What if I'm not satisfied with the cleaning?", a: "We stand behind our work. If you're not happy, contact us and we'll return to make it right at no extra cost." },
             ].map((item, idx) => (

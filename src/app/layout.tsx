@@ -5,6 +5,10 @@ import StagingBanner from '@/components/StagingBanner';
 import ChatbotPanel from '@/components/ChatbotPanel';
 import { generateMetadata as generateSeoMetadata } from '@/lib/seo';
 import { getRobotsObject } from '@/lib/environment';
+import '@fontsource/cinzel/700.css';
+import '@fontsource/manrope/400.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
 import '@/styles/globals.css';
 
 // Root layout uses default homepage canonical
@@ -47,6 +51,19 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" />
       </head>
       <body className="flex flex-col min-h-screen bg-white text-grey-700">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'LocalBusiness',
+            name: 'Neatedge Cleaning Ltd',
+            url: 'https://www.neatedgecleaning.com/',
+            telephone: '+447414451722',
+            email: 'info@neatedgecleaning.com',
+            image: 'https://www.neatedgecleaning.com/images/neatedge-curated/hero.webp',
+            areaServed: ['West Drayton', 'Uxbridge', 'Hayes', 'Hillingdon', 'Heathrow'],
+          }) }}
+        />
         <StagingBanner />
         <Header />
         <main className="flex-grow">{children}</main>
